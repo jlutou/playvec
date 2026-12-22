@@ -1,0 +1,473 @@
+{
+  "all": {
+    "A": {
+      "n": 100,
+      "cost": 0.05646415,
+      "input": 136027,
+      "output": 18727,
+      "cached": 0,
+      "accepted": 42,
+      "truncated": 10,
+      "costPer": 0.0013443845238095237,
+      "medianSeconds": 4.230984875001013
+    },
+    "B": {
+      "n": 100,
+      "cost": 0.039684,
+      "input": 27558,
+      "output": 28477,
+      "cached": 0,
+      "accepted": 52,
+      "truncated": 34,
+      "costPer": 0.0007631538461538461,
+      "medianSeconds": 4.012705354485661
+    },
+    "fallback": {
+      "n": 100,
+      "cost": 0.0391916,
+      "input": 68702,
+      "output": 19119,
+      "cached": 0,
+      "accepted": 66,
+      "truncated": 11,
+      "costPer": 0.0005938121212121212,
+      "medianSeconds": 3.6158631874714047
+    },
+    "detected": 63,
+    "styleDetected": 100,
+    "stylePatches": 100,
+    "styleAccepted": 100
+  },
+  "byKind": {
+    "size": {
+      "A": {
+        "n": 20,
+        "cost": 0.0098424,
+        "input": 27204,
+        "output": 2537,
+        "cached": 0,
+        "accepted": 19,
+        "truncated": 1,
+        "costPer": 0.0005180210526315789,
+        "medianSeconds": 4.156586604483891
+      },
+      "B": {
+        "n": 20,
+        "cost": 0.0038316,
+        "input": 5742,
+        "output": 2236,
+        "cached": 0,
+        "accepted": 20,
+        "truncated": 0,
+        "costPer": 0.00019158,
+        "medianSeconds": 2.80491158348741
+      },
+      "fallback": {
+        "n": 20,
+        "cost": 0.0038316,
+        "input": 5742,
+        "output": 2236,
+        "cached": 0,
+        "accepted": 20,
+        "truncated": 0,
+        "costPer": 0.00019158,
+        "medianSeconds": 2.80491158348741
+      },
+      "detected": 20,
+      "styleDetected": 20,
+      "stylePatches": 20,
+      "styleAccepted": 20
+    },
+    "spacing": {
+      "A": {
+        "n": 20,
+        "cost": 0.0118092,
+        "input": 27204,
+        "output": 4176,
+        "cached": 0,
+        "accepted": 14,
+        "truncated": 2,
+        "costPer": 0.0008435142857142857,
+        "medianSeconds": 4.5122745205299
+      },
+      "B": {
+        "n": 20,
+        "cost": 0.008918,
+        "input": 5584,
+        "output": 6501,
+        "cached": 0,
+        "accepted": 12,
+        "truncated": 6,
+        "costPer": 0.0007431666666666667,
+        "medianSeconds": 5.833963916986249
+      },
+      "fallback": {
+        "n": 20,
+        "cost": 0.008717,
+        "input": 13368,
+        "output": 4641,
+        "cached": 0,
+        "accepted": 17,
+        "truncated": 0,
+        "costPer": 0.000512764705882353,
+        "medianSeconds": 4.24587804148905
+      },
+      "detected": 13,
+      "styleDetected": 20,
+      "stylePatches": 20,
+      "styleAccepted": 20
+    },
+    "type": {
+      "A": {
+        "n": 20,
+        "cost": 0.013464,
+        "input": 27204,
+        "output": 5555,
+        "cached": 0,
+        "accepted": 0,
+        "truncated": 5,
+        "costPer": null,
+        "medianSeconds": 5.012287937512156
+      },
+      "B": {
+        "n": 20,
+        "cost": 0.0114926,
+        "input": 5677,
+        "output": 8631,
+        "cached": 0,
+        "accepted": 1,
+        "truncated": 12,
+        "costPer": 0.0114926,
+        "medianSeconds": 7.596498187514953
+      },
+      "fallback": {
+        "n": 20,
+        "cost": 0.0139532,
+        "input": 16797,
+        "output": 8264,
+        "cached": 0,
+        "accepted": 1,
+        "truncated": 11,
+        "costPer": 0.0139532,
+        "medianSeconds": 8.07170168752782
+      },
+      "detected": 10,
+      "styleDetected": 20,
+      "stylePatches": 20,
+      "styleAccepted": 20
+    },
+    "color": {
+      "A": {
+        "n": 20,
+        "cost": 0.01173775,
+        "input": 27211,
+        "output": 4115,
+        "cached": 0,
+        "accepted": 0,
+        "truncated": 2,
+        "costPer": null,
+        "medianSeconds": 4.24310747947311
+      },
+      "B": {
+        "n": 20,
+        "cost": 0.003079,
+        "input": 5591,
+        "output": 1634,
+        "cached": 0,
+        "accepted": 19,
+        "truncated": 0,
+        "costPer": 0.00016205263157894738,
+        "medianSeconds": 2.6512262909673154
+      },
+      "fallback": {
+        "n": 20,
+        "cost": 0.003079,
+        "input": 5591,
+        "output": 1634,
+        "cached": 0,
+        "accepted": 19,
+        "truncated": 0,
+        "costPer": 0.00016205263157894738,
+        "medianSeconds": 2.6512262909673154
+      },
+      "detected": 20,
+      "styleDetected": 20,
+      "stylePatches": 20,
+      "styleAccepted": 20
+    },
+    "paint": {
+      "A": {
+        "n": 20,
+        "cost": 0.0096108,
+        "input": 27204,
+        "output": 2344,
+        "cached": 0,
+        "accepted": 9,
+        "truncated": 0,
+        "costPer": 0.0010678666666666665,
+        "medianSeconds": 3.9132402080576867
+      },
+      "B": {
+        "n": 20,
+        "cost": 0.0123628,
+        "input": 4964,
+        "output": 9475,
+        "cached": 0,
+        "accepted": 0,
+        "truncated": 16,
+        "costPer": null,
+        "medianSeconds": 8.61063077102881
+      },
+      "fallback": {
+        "n": 20,
+        "cost": 0.0096108,
+        "input": 27204,
+        "output": 2344,
+        "cached": 0,
+        "accepted": 9,
+        "truncated": 0,
+        "costPer": 0.0010678666666666665,
+        "medianSeconds": 3.9132402080576867
+      },
+      "detected": 0,
+      "styleDetected": 20,
+      "stylePatches": 20,
+      "styleAccepted": 20
+    }
+  },
+  "sensitivity": {
+    "B": {
+      "advantage": 10,
+      "savingsPct": 43.23396077252285,
+      "ranges": {
+        "advantage": [
+          8,
+          11
+        ],
+        "savingsPct": [
+          40.871554576043124,
+          45.66952470338366
+        ]
+      }
+    },
+    "fallback": {
+      "advantage": 24,
+      "savingsPct": 55.830187666140205,
+      "ranges": {
+        "advantage": [
+          22,
+          24
+        ],
+        "savingsPct": [
+          54.65584257669618,
+          56.78782916143121
+        ]
+      }
+    }
+  },
+  "pairs": {
+    "00": 34,
+    "01": 24,
+    "10": 14,
+    "11": 28
+  },
+  "nonempty": {
+    "A": {
+      "n": 63,
+      "cost": 0.03446195,
+      "input": 85748,
+      "output": 10862,
+      "cached": 0,
+      "accepted": 28,
+      "truncated": 5,
+      "costPer": 0.0012307839285714286,
+      "medianSeconds": 4.226507500046864
+    },
+    "B": {
+      "n": 63,
+      "cost": 0.0171894,
+      "input": 18423,
+      "output": 11254,
+      "cached": 0,
+      "accepted": 52,
+      "truncated": 6,
+      "costPer": 0.00033056538461538463,
+      "medianSeconds": 3.1447308330098167
+    },
+    "fallback": {
+      "n": 63,
+      "cost": 0.0171894,
+      "input": 18423,
+      "output": 11254,
+      "cached": 0,
+      "accepted": 52,
+      "truncated": 6,
+      "costPer": 0.00033056538461538463,
+      "medianSeconds": 3.1447308330098167
+    },
+    "detected": 63,
+    "styleDetected": 63,
+    "stylePatches": 63,
+    "styleAccepted": 63
+  },
+  "empty": {
+    "A": {
+      "n": 37,
+      "cost": 0.0220022,
+      "input": 50279,
+      "output": 7865,
+      "cached": 0,
+      "accepted": 14,
+      "truncated": 5,
+      "costPer": 0.0015715857142857143,
+      "medianSeconds": 4.238196708029136
+    },
+    "B": {
+      "n": 37,
+      "cost": 0.0224946,
+      "input": 9135,
+      "output": 17223,
+      "cached": 0,
+      "accepted": 0,
+      "truncated": 28,
+      "costPer": null,
+      "medianSeconds": 8.524175542057492
+    },
+    "fallback": {
+      "n": 37,
+      "cost": 0.0220022,
+      "input": 50279,
+      "output": 7865,
+      "cached": 0,
+      "accepted": 14,
+      "truncated": 5,
+      "costPer": 0.0015715857142857143,
+      "medianSeconds": 4.238196708029136
+    },
+    "detected": 0,
+    "styleDetected": 37,
+    "stylePatches": 37,
+    "styleAccepted": 37
+  },
+  "excluded": [
+    "account",
+    "checkout"
+  ],
+  "exactStable": {
+    "A": {
+      "n": 90,
+      "cost": 0.0512624,
+      "input": 122486,
+      "output": 17212,
+      "cached": 0,
+      "accepted": 38,
+      "truncated": 9,
+      "costPer": 0.0013490105263157894,
+      "medianSeconds": 4.258532812469639
+    },
+    "B": {
+      "n": 90,
+      "cost": 0.0352812,
+      "input": 24774,
+      "output": 25272,
+      "cached": 0,
+      "accepted": 47,
+      "truncated": 29,
+      "costPer": 0.000750663829787234,
+      "medianSeconds": 3.881740937475115
+    },
+    "fallback": {
+      "n": 90,
+      "cost": 0.0354201,
+      "input": 61470,
+      "output": 17406,
+      "cached": 0,
+      "accepted": 59,
+      "truncated": 10,
+      "costPer": 0.0006003406779661018,
+      "medianSeconds": 3.6356614374672063
+    },
+    "detected": 57,
+    "styleDetected": 90,
+    "stylePatches": 90,
+    "styleAccepted": 90
+  },
+  "rawBrowserAll": {
+    "A": {
+      "n": 100,
+      "cost": 0.05646415,
+      "input": 136027,
+      "output": 18727,
+      "cached": 0,
+      "accepted": 41,
+      "truncated": 10,
+      "costPer": 0.0013771743902439024,
+      "medianSeconds": 4.230984875001013
+    },
+    "B": {
+      "n": 100,
+      "cost": 0.039684,
+      "input": 27558,
+      "output": 28477,
+      "cached": 0,
+      "accepted": 50,
+      "truncated": 34,
+      "costPer": 0.00079368,
+      "medianSeconds": 4.012705354485661
+    },
+    "fallback": {
+      "n": 100,
+      "cost": 0.0391916,
+      "input": 68702,
+      "output": 19119,
+      "cached": 0,
+      "accepted": 65,
+      "truncated": 11,
+      "costPer": 0.0006029476923076923,
+      "medianSeconds": 3.6158631874714047
+    },
+    "detected": 63,
+    "styleDetected": 100,
+    "stylePatches": 100,
+    "styleAccepted": 93
+  },
+  "browserStable": {
+    "A": {
+      "n": 90,
+      "cost": 0.0512624,
+      "input": 122486,
+      "output": 17212,
+      "cached": 0,
+      "accepted": 39,
+      "truncated": 9,
+      "costPer": 0.0013144205128205128,
+      "medianSeconds": 4.258532812469639
+    },
+    "B": {
+      "n": 90,
+      "cost": 0.0352812,
+      "input": 24774,
+      "output": 25272,
+      "cached": 0,
+      "accepted": 47,
+      "truncated": 29,
+      "costPer": 0.000750663829787234,
+      "medianSeconds": 3.881740937475115
+    },
+    "fallback": {
+      "n": 90,
+      "cost": 0.0354201,
+      "input": 61470,
+      "output": 17406,
+      "cached": 0,
+      "accepted": 60,
+      "truncated": 10,
+      "costPer": 0.0005903350000000001,
+      "medianSeconds": 3.6356614374672063
+    },
+    "detected": 57,
+    "styleDetected": 90,
+    "stylePatches": 90,
+    "styleAccepted": 90
+  }
+}

@@ -1,0 +1,3070 @@
+{
+  "account-colorA": {
+    "cached": 0,
+    "cost": 0.00045685,
+    "finish": "stop",
+    "input": 1348,
+    "model": "openai/gpt-5.6-luna",
+    "output": 100,
+    "patch": {
+      "after": "background:#ffecb5",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ffecb5\"}",
+    "request_sha256": "6ab82b768cbb34bfdf336d5da604c6f1f04f2bf89a255a8fd5b5795b7f06e109",
+    "seconds": 3.3534149170154706
+  },
+  "account-colorB": {
+    "cached": 0,
+    "cost": 0.0001482,
+    "finish": "stop",
+    "input": 267,
+    "model": "openai/gpt-5.6-luna",
+    "output": 79,
+    "patch": {
+      "after": "background:#ffeebb",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ffeebb\"}",
+    "request_sha256": "817e5780434a629fd1b1f908a197c813e7e698485258c75f1542617ca36962fa",
+    "seconds": 3.0224488750100136
+  },
+  "account-paintA": {
+    "cached": 0,
+    "cost": 0.0004194,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 69,
+    "patch": {
+      "after": "border-radius:6px",
+      "before": "border-radius:25px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:25px\",\"after\":\"border-radius:6px\"}",
+    "request_sha256": "c46146927d73af47df364280e4e6b5ed2a85f1309dbfa2a2eef0548b2f92c59e",
+    "seconds": 3.0785923750372604
+  },
+  "account-paintB": {
+    "cached": 0,
+    "cost": 0.0006614,
+    "finish": "length",
+    "input": 235,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background",
+    "request_sha256": "4ff20d00794b713d9b2b772efae4bdf2c6f4e472ab392aa160d446517083b5fc",
+    "seconds": 8.410285249934532
+  },
+  "account-sizeA": {
+    "cached": 0,
+    "cost": 0.0004614,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 104,
+    "patch": {
+      "after": "height:68px",
+      "before": "height:91px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:91px\",\"after\":\"height:68px\"}",
+    "request_sha256": "338f8b8291e5fe9e851e49732e1c9861d53aec1b9b1d773bd904c712b9007939",
+    "seconds": 3.5080060419859365
+  },
+  "account-sizeB": {
+    "cached": 0,
+    "cost": 0.0001636,
+    "finish": "stop",
+    "input": 284,
+    "model": "openai/gpt-5.6-luna",
+    "output": 89,
+    "patch": {
+      "after": "height:68px",
+      "before": "height:91px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:91px\",\"after\":\"height:68px\"}",
+    "request_sha256": "9c3048698ae09a4fcdbfc6265e0f3b8934851f50f403868788b1772098c3bef7",
+    "seconds": 2.873215917032212
+  },
+  "account-spacingA": {
+    "cached": 0,
+    "cost": 0.0005526,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 180,
+    "patch": {
+      "after": "padding-top:15px",
+      "before": "padding-top:34px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-top:34px\",\"after\":\"padding-top:15px\"}",
+    "request_sha256": "e4fb627a008fcdf477820736a8d239a0b9c6406ef511adb2bacf1dbd64b3b7a6",
+    "seconds": 3.6127369169844314
+  },
+  "account-spacingB": {
+    "cached": 0,
+    "cost": 0.0006614,
+    "finish": "length",
+    "input": 235,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "8d665543d22101d35d5e902d4184b060040b3c5be6509345ce395d744370e258",
+    "seconds": 8.135126790963113
+  },
+  "account-typeA": {
+    "cached": 0,
+    "cost": 0.000525,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 157,
+    "patch": {
+      "after": "padding-top:9px",
+      "before": "padding-top:15px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-top:15px\",\"after\":\"padding-top:9px\"}",
+    "request_sha256": "de3c303639880a8939e5a2a48cfbce6a2808fa92b561d527880cd5a615ef010f",
+    "seconds": 3.877070041024126
+  },
+  "account-typeB": {
+    "cached": 0,
+    "cost": 0.0006614,
+    "finish": "length",
+    "input": 235,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "ae46993be06e00fa4e6234b7e53f53bdc11423355359351d2fe5eb3647f5c47d",
+    "seconds": 9.032005541026592
+  },
+  "article-colorA": {
+    "cached": 0,
+    "cost": 0.00063385,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 245,
+    "patch": {
+      "after": "color:#164e3b",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#164e3b\"}",
+    "request_sha256": "a102bf63f9d8bd41dd6d651e93e094455493d36e49f2b2f62432cef3d59501cd",
+    "seconds": 5.873633916955441
+  },
+  "article-colorB": {
+    "cached": 0,
+    "cost": 0.0001602,
+    "finish": "stop",
+    "input": 279,
+    "model": "openai/gpt-5.6-luna",
+    "output": 87,
+    "patch": {
+      "after": "color:#114433",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#114433\"}",
+    "request_sha256": "b95d57d99c31ded00ffe9cea7d378cd10f51bbbb9f3e85d43a94b2f4c1fc63d3",
+    "seconds": 2.658613915904425
+  },
+  "article-paintA": {
+    "cached": 0,
+    "cost": 0.00045625,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 97,
+    "patch": {
+      "after": "border-radius:4px",
+      "before": "border-radius:22px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:22px\",\"after\":\"border-radius:4px\"}",
+    "request_sha256": "d531990b5a8ebf74fa51ac9ac8e0e77cabb380e72160c43ec47f4d314c3586ed",
+    "seconds": 4.48274029197637
+  },
+  "article-paintB": {
+    "cached": 0,
+    "cost": 0.000664,
+    "finish": "length",
+    "input": 248,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "34a08a3a40be376089787fc6d85feffbe8eb9f6d65adca112a9426020ec110da",
+    "seconds": 9.75073633401189
+  },
+  "article-sizeA": {
+    "cached": 0,
+    "cost": 0.00044665,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 89,
+    "patch": {
+      "after": "width:250px",
+      "before": "width:304px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:304px\",\"after\":\"width:250px\"}",
+    "request_sha256": "58f288d976b94373625300afe2497a2c1820f00a3255b8c3d45f427f8a45d377",
+    "seconds": 4.235462249955162
+  },
+  "article-sizeB": {
+    "cached": 0,
+    "cost": 0.0001276,
+    "finish": "stop",
+    "input": 260,
+    "model": "openai/gpt-5.6-luna",
+    "output": 63,
+    "patch": {
+      "after": "width:250px",
+      "before": "width:304px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:304px\",\"after\":\"width:250px\"}",
+    "request_sha256": "45df8562fec0ba6bc4bd2a5396b0f77941fa6441917aa1261cbd8ab69040d1a5",
+    "seconds": 2.0751404999755323
+  },
+  "article-spacingA": {
+    "cached": 0,
+    "cost": 0.00060505,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 221,
+    "patch": {
+      "after": "margin-left:20px",
+      "before": "margin-left:39px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:39px\",\"after\":\"margin-left:20px\"}",
+    "request_sha256": "71dd4e084930bb35d50e2306856c11980508d98da30054a501d8f6c5ed554332",
+    "seconds": 5.319952874910086
+  },
+  "article-spacingB": {
+    "cached": 0,
+    "cost": 0.0003268,
+    "finish": "stop",
+    "input": 260,
+    "model": "openai/gpt-5.6-luna",
+    "output": 229,
+    "patch": {
+      "after": "margin-left:20px",
+      "before": "margin-left:39px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:39px\",\"after\":\"margin-left:20px\"}",
+    "request_sha256": "a9489d3ec7bdb0623e56606b0d6e78d375a83b083baa52cbd41c9321678b26fc",
+    "seconds": 4.988954499945976
+  },
+  "article-typeA": {
+    "cached": 0,
+    "cost": 0.00042385,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 70,
+    "patch": {
+      "after": "font-size:16px",
+      "before": "font-size:21px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:21px\",\"after\":\"font-size:16px\"}",
+    "request_sha256": "491fe05a726bc444ffbaeec82b5ea924eaf081ac05d66ed273ea4bcafd1f9432",
+    "seconds": 3.051810916978866
+  },
+  "article-typeB": {
+    "cached": 0,
+    "cost": 0.0006774,
+    "finish": "length",
+    "input": 315,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "0a0b95b0581d7a873e00753b9d2fc5988a5415c0b79e06b02c8976bad737dccf",
+    "seconds": 8.179069916950539
+  },
+  "audio-colorA": {
+    "cached": 0,
+    "cost": 0.0004264,
+    "finish": "stop",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 74,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "b409cbe62f7d187ff28ad0ebcdc64ce755178a7ed254dd374a4415dc10af6748",
+    "seconds": 3.335675375070423
+  },
+  "audio-colorB": {
+    "cached": 0,
+    "cost": 0.0002064,
+    "finish": "stop",
+    "input": 270,
+    "model": "openai/gpt-5.6-luna",
+    "output": 127,
+    "patch": {
+      "after": "background:#cceedd",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cceedd\"}",
+    "request_sha256": "277b8a848289af4cf632a15e7eea25470e7cb6548c11171ae7657bbc7a158fac",
+    "seconds": 3.654773416928947
+  },
+  "audio-paintA": {
+    "cached": 0,
+    "cost": 0.0004996,
+    "finish": "stop",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 135,
+    "patch": {
+      "after": "border-radius:12px",
+      "before": "border-radius:19px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:19px\",\"after\":\"border-radius:12px\"}",
+    "request_sha256": "115f0b7aef1e3aa94aecc55a725e07f8803dddb28f11600eaf4d17fbc55be26c",
+    "seconds": 3.9425936250481755
+  },
+  "audio-paintB": {
+    "cached": 0,
+    "cost": 0.0002434,
+    "finish": "stop",
+    "input": 239,
+    "model": "openai/gpt-5.6-luna",
+    "output": 163,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#cceedd"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#cceedd\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "c7301375be2397f338ec1d5dc86349c1f055292a510f64924f16d363a8b2572c",
+    "seconds": 3.8465970000252128
+  },
+  "audio-sizeA": {
+    "cached": 0,
+    "cost": 0.000952,
+    "finish": "length",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "cad912bcb6974025ea0caa2f8c3311600e071a6bd98195b27f46a599bdcc694d",
+    "seconds": 10.62965208303649
+  },
+  "audio-sizeB": {
+    "cached": 0,
+    "cost": 0.000301,
+    "finish": "stop",
+    "input": 323,
+    "model": "openai/gpt-5.6-luna",
+    "output": 197,
+    "patch": {
+      "after": "height:72px",
+      "before": "height:93px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:93px\",\"after\":\"height:72px\"}",
+    "request_sha256": "cb477b038858f36acac17ad860a9e3dd90e5d806008fef4f94c373110c30b903",
+    "seconds": 3.670419625006616
+  },
+  "audio-spacingA": {
+    "cached": 0,
+    "cost": 0.0005692,
+    "finish": "stop",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 193,
+    "patch": {
+      "after": "padding-left:17px",
+      "before": "padding-left:36px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-left:36px\",\"after\":\"padding-left:17px\"}",
+    "request_sha256": "747bcbed442ac4b21bfd2416b1cbdfa7d8c979239e3c6a7653b232814eb5424b",
+    "seconds": 6.0984279999975115
+  },
+  "audio-spacingB": {
+    "cached": 0,
+    "cost": 0.0003058,
+    "finish": "stop",
+    "input": 239,
+    "model": "openai/gpt-5.6-luna",
+    "output": 215,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#cceedd"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#cceedd\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "3cb4f828c04e19cc012b4c70686ef4a9ec1da8853b22a4568d0f50962678707f",
+    "seconds": 4.317130083916709
+  },
+  "audio-typeA": {
+    "cached": 0,
+    "cost": 0.000952,
+    "finish": "length",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "00496ed2b17c916983b0fc5f49036b1b42c9ba0c0f0b9eabfb4d697212396656",
+    "seconds": 11.879594833939336
+  },
+  "audio-typeB": {
+    "cached": 0,
+    "cost": 0.0003634,
+    "finish": "stop",
+    "input": 239,
+    "model": "openai/gpt-5.6-luna",
+    "output": 263,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#cceedd"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#cceedd\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "a0ef5e7027e7297b02e9048778065b1b57a144712ab3e7f25330da2ee974427b",
+    "seconds": 4.35395083297044
+  },
+  "board-colorA": {
+    "cached": 0,
+    "cost": 0.0009565,
+    "finish": "length",
+    "input": 1369,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "b754851b8fddb46e61ca4c9f83a914fb87a8b47b6eff4bc9cade32a46d9dceac",
+    "seconds": 9.192217958974652
+  },
+  "board-colorB": {
+    "cached": 0,
+    "cost": 0.0001404,
+    "finish": "stop",
+    "input": 288,
+    "model": "openai/gpt-5.6-luna",
+    "output": 69,
+    "patch": {
+      "after": "color:#441122",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#441122\"}",
+    "request_sha256": "ed3f7821d7d96ace9d2594fd5a50c16b4eafdb4b7ff0b6ce0762ce0eab037826",
+    "seconds": 2.483364125015214
+  },
+  "board-paintA": {
+    "cached": 0,
+    "cost": 0.0005317,
+    "finish": "stop",
+    "input": 1369,
+    "model": "openai/gpt-5.6-luna",
+    "output": 158,
+    "patch": {
+      "after": "border-radius:6px",
+      "before": "border-radius:18px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:18px\",\"after\":\"border-radius:6px\"}",
+    "request_sha256": "59b5f57eb0d3f590a2f886f5f2059f1666a3db45687ab2f92ef9e4d569f06761",
+    "seconds": 3.553844166104682
+  },
+  "board-paintB": {
+    "cached": 0,
+    "cost": 0.0006658,
+    "finish": "length",
+    "input": 257,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "655e1bc7238fc9fa369f69a53868aad7a25fafc5c7771a26d12ca8e949fc0d09",
+    "seconds": 9.084511124994606
+  },
+  "board-sizeA": {
+    "cached": 0,
+    "cost": 0.0004717,
+    "finish": "stop",
+    "input": 1369,
+    "model": "openai/gpt-5.6-luna",
+    "output": 108,
+    "patch": {
+      "after": "width:238px",
+      "before": "width:300px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:300px\",\"after\":\"width:238px\"}",
+    "request_sha256": "242f63a0ca9bd557bbad66a7c4065cb6a9790d0f739fa9d699f77e28a46ad4bd",
+    "seconds": 3.554646375006996
+  },
+  "board-sizeB": {
+    "cached": 0,
+    "cost": 0.000235,
+    "finish": "stop",
+    "input": 269,
+    "model": "openai/gpt-5.6-luna",
+    "output": 151,
+    "patch": {
+      "after": "width:238px",
+      "before": "width:300px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:300px\",\"after\":\"width:238px\"}",
+    "request_sha256": "6e1ca7476cb0e343f138f19b93f771d4f35f14b5fe7cb78df4533d323b2af9a8",
+    "seconds": 2.6194275829475373
+  },
+  "board-spacingA": {
+    "cached": 0,
+    "cost": 0.0004525,
+    "finish": "stop",
+    "input": 1369,
+    "model": "openai/gpt-5.6-luna",
+    "output": 92,
+    "patch": {
+      "after": "margin-left:16px",
+      "before": "margin-left:35px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:35px\",\"after\":\"margin-left:16px\"}",
+    "request_sha256": "41595c8bd33a07ba84a86f2ef4051dccb963a1bff0e5b37a3f157c938317d891",
+    "seconds": 4.067818291019648
+  },
+  "board-spacingB": {
+    "cached": 0,
+    "cost": 0.000283,
+    "finish": "stop",
+    "input": 269,
+    "model": "openai/gpt-5.6-luna",
+    "output": 191,
+    "patch": {
+      "after": "margin-left:16px",
+      "before": "margin-left:35px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:35px\",\"after\":\"margin-left:16px\"}",
+    "request_sha256": "bceb4930c2f9f941a8be8a89e9f4d8fc9e9289247e327a971b0be152142b00ec",
+    "seconds": 3.7607467910274863
+  },
+  "board-typeA": {
+    "cached": 0,
+    "cost": 0.0004309,
+    "finish": "stop",
+    "input": 1369,
+    "model": "openai/gpt-5.6-luna",
+    "output": 74,
+    "patch": {
+      "after": "font-size:16px",
+      "before": "font-size:23px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:23px\",\"after\":\"font-size:16px\"}",
+    "request_sha256": "89553d0216bb4e7cf8e87057ce1c389c016d9db83ae8c68289e7f4b3fb1341e3",
+    "seconds": 2.79916370799765
+  },
+  "board-typeB": {
+    "cached": 0,
+    "cost": 0.0006682,
+    "finish": "length",
+    "input": 269,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "b7360a8d363a3a44255655f641cbee2d0a019f3a5919e89b49ef59fd97458f61",
+    "seconds": 8.025796583038755
+  },
+  "checkout-colorA": {
+    "cached": 0,
+    "cost": 0.0004277,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 73,
+    "patch": {
+      "after": "color:#183042",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#183042\"}",
+    "request_sha256": "8f5c0fbba4927120b36ee256d5968c5b7b2419983bfdaea29c5cb3433ce231be",
+    "seconds": 3.96096212498378
+  },
+  "checkout-colorB": {
+    "cached": 0,
+    "cost": 0.0001388,
+    "finish": "stop",
+    "input": 280,
+    "model": "openai/gpt-5.6-luna",
+    "output": 69,
+    "patch": {
+      "after": "color:#441122",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#441122\"}",
+    "request_sha256": "44580db00d9bdc359fc051a12054025b21f61bd4108a0986db9bd22ae282cd0c",
+    "seconds": 2.392048083944246
+  },
+  "checkout-paintA": {
+    "cached": 0,
+    "cost": 0.0005201,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 150,
+    "patch": {
+      "after": "border-radius:6px",
+      "before": "border-radius:20px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:20px\",\"after\":\"border-radius:6px\"}",
+    "request_sha256": "50a568b2abae7c092b09fa5bc22e9d9c485d9a599e471196c934539509ddc3bd",
+    "seconds": 4.023592457990162
+  },
+  "checkout-paintB": {
+    "cached": 0,
+    "cost": 0.0006642,
+    "finish": "length",
+    "input": 249,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "574c2cf034b5787b0b6173379d3a9d39c02680dbd910ba03bf73267817c49360",
+    "seconds": 9.202836290933192
+  },
+  "checkout-sizeA": {
+    "cached": 0,
+    "cost": 0.0004541,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 95,
+    "patch": {
+      "after": "width:220px",
+      "before": "width:294px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:294px\",\"after\":\"width:220px\"}",
+    "request_sha256": "cd0fad187cc8c073ed3b9b860f8fa52eda89a63882ab41a617c48c35cc48209d",
+    "seconds": 4.391351708909497
+  },
+  "checkout-sizeB": {
+    "cached": 0,
+    "cost": 0.0001566,
+    "finish": "stop",
+    "input": 261,
+    "model": "openai/gpt-5.6-luna",
+    "output": 87,
+    "patch": {
+      "after": "width:220px",
+      "before": "width:294px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:294px\",\"after\":\"width:220px\"}",
+    "request_sha256": "4e1284be997ea987494e8cbdbe699ebf895efa28f878479c18503dac94e176e4",
+    "seconds": 2.4614934170385823
+  },
+  "checkout-spacingA": {
+    "cached": 0,
+    "cost": 0.0009545,
+    "finish": "length",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "fc480289c0b1aba1f26749879ee8c83960f1319cf79e8c6cc62093b1d56365ac",
+    "seconds": 11.089579041930847
+  },
+  "checkout-spacingB": {
+    "cached": 0,
+    "cost": 0.0004596,
+    "finish": "stop",
+    "input": 372,
+    "model": "openai/gpt-5.6-luna",
+    "output": 321,
+    "patch": {
+      "after": "margin-top:10px",
+      "before": "margin-top:36px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-top:36px\",\"after\":\"margin-top:10px\"}",
+    "request_sha256": "7107facb9c077b052b5d94da78a8a80c639e70ba3ca6cc77a7ee12f4a56ea3e6",
+    "seconds": 6.816943958052434
+  },
+  "checkout-typeA": {
+    "cached": 0,
+    "cost": 0.0004301,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 75,
+    "patch": {
+      "after": "font-size:16px",
+      "before": "font-size:23px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:23px\",\"after\":\"font-size:16px\"}",
+    "request_sha256": "b2f4c19638220ba567d262c5daaabb9b8925bf6e70f72cdb02dd7581c80ad193",
+    "seconds": 3.4570568749913946
+  },
+  "checkout-typeB": {
+    "cached": 0,
+    "cost": 0.0006876,
+    "finish": "length",
+    "input": 366,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "38cfa6b5b9a23cd6b6f949c20aaa97e3b30847673d2238b582c356018f42b794",
+    "seconds": 7.167199791991152
+  },
+  "compare-colorA": {
+    "cached": 0,
+    "cost": 0.00046345,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 103,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "9200624180d4d8e0da3f6b1693601ac609b4e9081d9ba0a3bc23f3638dfcadd9",
+    "seconds": 3.1519271669676527
+  },
+  "compare-colorB": {
+    "cached": 0,
+    "cost": 0.000135,
+    "finish": "stop",
+    "input": 279,
+    "model": "openai/gpt-5.6-luna",
+    "output": 66,
+    "patch": {
+      "after": "background:#cceedd",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cceedd\"}",
+    "request_sha256": "75a58bc015bd6351900417c24bada9b71ed11063895f43c9fe83214a63c85d03",
+    "seconds": 2.2315599999856204
+  },
+  "compare-paintA": {
+    "cached": 0,
+    "cost": 0.00048385,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 120,
+    "patch": {
+      "after": "border-radius:8px",
+      "before": "border-radius:21px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:21px\",\"after\":\"border-radius:8px\"}",
+    "request_sha256": "609f1ae301ca59de9c395036aaa8d1e7fe645d71af43eafe6d7cbb9af8aad5d6",
+    "seconds": 2.9026469169184566
+  },
+  "compare-paintB": {
+    "cached": 0,
+    "cost": 0.000664,
+    "finish": "length",
+    "input": 248,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "79a83ad9210bd0130d9328ef0a03ca1a8985fd85b13031e033af7314ea9aaf15",
+    "seconds": 9.47518287494313
+  },
+  "compare-sizeA": {
+    "cached": 0,
+    "cost": 0.00042265,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 69,
+    "patch": {
+      "after": "height:60px",
+      "before": "height:87px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:87px\",\"after\":\"height:60px\"}",
+    "request_sha256": "70dc7e8d006833d6488490e6efb3b62257096a0729cb20981e217fc2ad5df104",
+    "seconds": 3.0451652499614283
+  },
+  "compare-sizeB": {
+    "cached": 0,
+    "cost": 0.000226,
+    "finish": "stop",
+    "input": 320,
+    "model": "openai/gpt-5.6-luna",
+    "output": 135,
+    "patch": {
+      "after": "height:60px",
+      "before": "height:87px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:87px\",\"after\":\"height:60px\"}",
+    "request_sha256": "6c6642ae292a05f6227e1e0c27f3aa21d9d8d0734664906a905de8d3312c415c",
+    "seconds": 3.654246374964714
+  },
+  "compare-spacingA": {
+    "cached": 0,
+    "cost": 0.00052345,
+    "finish": "stop",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 153,
+    "patch": {
+      "after": "padding-top:12px",
+      "before": "padding-top:37px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-top:37px\",\"after\":\"padding-top:12px\"}",
+    "request_sha256": "1eff5672e107e4bef0a05ffee2d66c885cfc276050ee02a2186bd61d22d1dd5a",
+    "seconds": 3.5253686659270898
+  },
+  "compare-spacingB": {
+    "cached": 0,
+    "cost": 0.000664,
+    "finish": "length",
+    "input": 248,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "f5a30d7b3feef68e8afad8878dfaddf4f81960d28df77cfa7083b1a7a099be55",
+    "seconds": 8.78812687494792
+  },
+  "compare-typeA": {
+    "cached": 0,
+    "cost": 0.00095425,
+    "finish": "length",
+    "input": 1360,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "4664913d48bfe6bc53559951b7a67a6512aed74b60d165f75bdd3dd6a3c82f34",
+    "seconds": 9.520347292069346
+  },
+  "compare-typeB": {
+    "cached": 0,
+    "cost": 0.0005524,
+    "finish": "stop",
+    "input": 248,
+    "model": "openai/gpt-5.6-luna",
+    "output": 419,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#cceedd"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#cceedd\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "8d209dd7cc491355756e6d8c65c4f68b2f4208e9df98c73b404d2d40f4534bdf",
+    "seconds": 5.568588374997489
+  },
+  "event-colorA": {
+    "cached": 0,
+    "cost": 0.00065955,
+    "finish": "stop",
+    "input": 1362,
+    "model": "openai/gpt-5.6-luna",
+    "output": 266,
+    "patch": {
+      "after": "color:#14532d",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#14532d\"}",
+    "request_sha256": "675e1e9655555d27d162c36a79afe0985a4fc164b0b25b6579298b859b925037",
+    "seconds": 6.105238166986965
+  },
+  "event-colorB": {
+    "cached": 0,
+    "cost": 0.0001402,
+    "finish": "stop",
+    "input": 281,
+    "model": "openai/gpt-5.6-luna",
+    "output": 70,
+    "patch": {
+      "after": "color:#114433",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#114433\"}",
+    "request_sha256": "d46c5200d4e19002d25e865e46626a7a2f01e136c379b33b27ae7084918d4f8d",
+    "seconds": 2.617187875090167
+  },
+  "event-paintA": {
+    "cached": 0,
+    "cost": 0.00050115,
+    "finish": "stop",
+    "input": 1362,
+    "model": "openai/gpt-5.6-luna",
+    "output": 134,
+    "patch": {
+      "after": "border-radius:4px",
+      "before": "border-radius:24px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:24px\",\"after\":\"border-radius:4px\"}",
+    "request_sha256": "c905b145a915edeaa3d781b622dc2385cd8019c844a1e8eeb86c6f2d0b8ee3da",
+    "seconds": 4.024526292108931
+  },
+  "event-paintB": {
+    "cached": 0,
+    "cost": 0.0006644,
+    "finish": "length",
+    "input": 250,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "f2916dfccb39a64e7fd41a6352e062bbbe90829ca6c4ca247d28d6ac7c7e2a47",
+    "seconds": 7.639505125000142
+  },
+  "event-sizeA": {
+    "cached": 0,
+    "cost": 0.00046635,
+    "finish": "stop",
+    "input": 1362,
+    "model": "openai/gpt-5.6-luna",
+    "output": 105,
+    "patch": {
+      "after": "width:232px",
+      "before": "width:298px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:298px\",\"after\":\"width:232px\"}",
+    "request_sha256": "74dea83beca386f5adb3ed1f1b84682a4a571d1f353d3c9b126ff233f4099306",
+    "seconds": 4.198705333983526
+  },
+  "event-sizeB": {
+    "cached": 0,
+    "cost": 0.0001304,
+    "finish": "stop",
+    "input": 262,
+    "model": "openai/gpt-5.6-luna",
+    "output": 65,
+    "patch": {
+      "after": "width:232px",
+      "before": "width:298px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:298px\",\"after\":\"width:232px\"}",
+    "request_sha256": "ba545ffa3b3b23f0a40688d634f7a24e8542771e81a94d4742c9fe2482ebcdc6",
+    "seconds": 2.6212395830079913
+  },
+  "event-spacingA": {
+    "cached": 0,
+    "cost": 0.00046635,
+    "finish": "stop",
+    "input": 1362,
+    "model": "openai/gpt-5.6-luna",
+    "output": 105,
+    "patch": {
+      "after": "margin-top:20px",
+      "before": "margin-top:40px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-top:40px\",\"after\":\"margin-top:20px\"}",
+    "request_sha256": "06f63ea0ddd829bf6a55c51d189225032e9f4dc176c1aba86b484b5a1506526b",
+    "seconds": 4.226507500046864
+  },
+  "event-spacingB": {
+    "cached": 0,
+    "cost": 0.0002782,
+    "finish": "stop",
+    "input": 341,
+    "model": "openai/gpt-5.6-luna",
+    "output": 175,
+    "patch": {
+      "after": "margin-top:20px",
+      "before": "margin-top:40px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-top:40px\",\"after\":\"margin-top:20px\"}",
+    "request_sha256": "a4f7914fb8fc7f5447a909f28af80bde56d5df65fbc70a7d4c56277f4f9b5d13",
+    "seconds": 3.209590833983384
+  },
+  "event-typeA": {
+    "cached": 0,
+    "cost": 0.00043275,
+    "finish": "stop",
+    "input": 1362,
+    "model": "openai/gpt-5.6-luna",
+    "output": 77,
+    "patch": {
+      "after": "font-size:16px",
+      "before": "font-size:21px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:21px\",\"after\":\"font-size:16px\"}",
+    "request_sha256": "1522576a913998cbad44062b3794fa8df8422e65812599aab7c0ab1e9c259a47",
+    "seconds": 3.65495954209473
+  },
+  "event-typeB": {
+    "cached": 0,
+    "cost": 0.0005254,
+    "finish": "stop",
+    "input": 335,
+    "model": "openai/gpt-5.6-luna",
+    "output": 382,
+    "patch": {
+      "after": "font-size:15px",
+      "before": "font-size:21px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:21px\",\"after\":\"font-size:15px\"}",
+    "request_sha256": "9b2aa5e7ce094925e8ce05213e37a197935789c4aae4f0a315d1cf514e07d8d0",
+    "seconds": 6.676360332989134
+  },
+  "gallery-colorA": {
+    "cached": 0,
+    "cost": 0.000503,
+    "finish": "stop",
+    "input": 1355,
+    "model": "openai/gpt-5.6-luna",
+    "output": 137,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "07250ef5bfa6981fb78f325f52366c8914aba57a1b28d31564da61ed30a5a00a",
+    "seconds": 4.123900417005643
+  },
+  "gallery-colorB": {
+    "cached": 0,
+    "cost": 8e-05,
+    "finish": "stop",
+    "input": 274,
+    "model": "openai/gpt-5.6-luna",
+    "output": 21,
+    "patch": {
+      "after": "background:#ccddeeff",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ccddeeff\"}",
+    "request_sha256": "52ef5194843100b57afaabe6406ba5d02fed1c22d3a44e0a3d1591fa41dc659d",
+    "seconds": 1.1005688339937478
+  },
+  "gallery-paintA": {
+    "cached": 0,
+    "cost": 0.00048115,
+    "finish": "stop",
+    "input": 1354,
+    "model": "openai/gpt-5.6-luna",
+    "output": 119,
+    "patch": {
+      "after": "border-radius:8px",
+      "before": "border-radius:19px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:19px\",\"after\":\"border-radius:8px\"}",
+    "request_sha256": "a9017524785fab5e9c19de18248fda6b91a48f17b174fa9893169f17292353ac",
+    "seconds": 4.067866625031456
+  },
+  "gallery-paintB": {
+    "cached": 0,
+    "cost": 0.0006628,
+    "finish": "length",
+    "input": 242,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "db561dc56654e071772ae56bfe73d57ecd1b82a2eca111d3fa3af8bf0263cb10",
+    "seconds": 9.004206249956042
+  },
+  "gallery-sizeA": {
+    "cached": 0,
+    "cost": 0.00050035,
+    "finish": "stop",
+    "input": 1354,
+    "model": "openai/gpt-5.6-luna",
+    "output": 135,
+    "patch": {
+      "after": "height:88px",
+      "before": "height:101px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:101px\",\"after\":\"height:88px\"}",
+    "request_sha256": "a3e5085d2818e1963d5a38c34087b5bf6967c774726abf2883bf3a5aafe02ae1",
+    "seconds": 4.854879042017274
+  },
+  "gallery-sizeB": {
+    "cached": 0,
+    "cost": 0.0002194,
+    "finish": "stop",
+    "input": 299,
+    "model": "openai/gpt-5.6-luna",
+    "output": 133,
+    "patch": {
+      "after": "height:88px",
+      "before": "height:101px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:101px\",\"after\":\"height:88px\"}",
+    "request_sha256": "d073c8823684f1951e6f53d5cebdc7e933e04983c849b63ae852670b92618a06",
+    "seconds": 3.1579901669174433
+  },
+  "gallery-spacingA": {
+    "cached": 0,
+    "cost": 0.00055915,
+    "finish": "stop",
+    "input": 1354,
+    "model": "openai/gpt-5.6-luna",
+    "output": 184,
+    "patch": {
+      "after": "padding-left:25px",
+      "before": "padding-left:37px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-left:37px\",\"after\":\"padding-left:25px\"}",
+    "request_sha256": "40163968d2f25d4f94445c9c0153010cba4326638674f3ed671995215465ef59",
+    "seconds": 4.493383749970235
+  },
+  "gallery-spacingB": {
+    "cached": 0,
+    "cost": 0.0004852,
+    "finish": "stop",
+    "input": 272,
+    "model": "openai/gpt-5.6-luna",
+    "output": 359,
+    "patch": {
+      "after": "padding-left:25px",
+      "before": "padding-left:37px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-left:37px\",\"after\":\"padding-left:25px\"}",
+    "request_sha256": "e2b89e185014ae1917e758a0b10994bcf3fcd7e6aba7ce199b3a8ad5bea320e0",
+    "seconds": 6.1485745419049636
+  },
+  "gallery-typeA": {
+    "cached": 0,
+    "cost": 0.00081115,
+    "finish": "stop",
+    "input": 1354,
+    "model": "openai/gpt-5.6-luna",
+    "output": 394,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#ccddee"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#ccddee\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "99f26a7e135242252f28f66bcd2094f61f68b7bd5c1e06828b26c7f3ff18140f",
+    "seconds": 7.158163332962431
+  },
+  "gallery-typeB": {
+    "cached": 0,
+    "cost": 0.0006472,
+    "finish": "stop",
+    "input": 242,
+    "model": "openai/gpt-5.6-luna",
+    "output": 499,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#ccddee"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#ccddee\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "2bab1941b0d40189b961ae172d8a8541577d8345b0491cb93548b016d43c180e",
+    "seconds": 8.592694915947504
+  },
+  "invoice-colorA": {
+    "cached": 0,
+    "cost": 0.0004794,
+    "finish": "stop",
+    "input": 1371,
+    "model": "openai/gpt-5.6-luna",
+    "output": 114,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "59530f1847e48df78dfc58fcbae563c8613a41cc624e3bb7ac2a80d377150950",
+    "seconds": 3.4517609169706702
+  },
+  "invoice-colorB": {
+    "cached": 0,
+    "cost": 0.0001552,
+    "finish": "stop",
+    "input": 290,
+    "model": "openai/gpt-5.6-luna",
+    "output": 81,
+    "patch": {
+      "after": "background:#cceedd",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cceedd\"}",
+    "request_sha256": "81642dfc02fe66bc65d35905ea8b54ac1e816479049c40712e5ae9c7dd994441",
+    "seconds": 2.643838666030206
+  },
+  "invoice-paintA": {
+    "cached": 0,
+    "cost": 0.0004602,
+    "finish": "stop",
+    "input": 1371,
+    "model": "openai/gpt-5.6-luna",
+    "output": 98,
+    "patch": {
+      "after": "border-radius:8px",
+      "before": "border-radius:25px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:25px\",\"after\":\"border-radius:8px\"}",
+    "request_sha256": "f962a4219dff597dc4a5ee60506f0b8dbb766ade15ccd80d8a137fb6b3dce5a2",
+    "seconds": 3.4766013339394704
+  },
+  "invoice-paintB": {
+    "cached": 0,
+    "cost": 0.0006662,
+    "finish": "length",
+    "input": 259,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "ecd14a22bcd95104c0b1bdf36bc8125835915fa7aa512808a8e378f0edcd97a0",
+    "seconds": 8.107425750000402
+  },
+  "invoice-sizeA": {
+    "cached": 0,
+    "cost": 0.0005394,
+    "finish": "stop",
+    "input": 1371,
+    "model": "openai/gpt-5.6-luna",
+    "output": 164,
+    "patch": {
+      "after": "height:84px",
+      "before": "height:99px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:99px\",\"after\":\"height:84px\"}",
+    "request_sha256": "039c9e6db9fb3a5cceb495b7b6895841ef60cc2e2d59dfb6d332bbd6fc817137",
+    "seconds": 3.7913487498881295
+  },
+  "invoice-sizeB": {
+    "cached": 0,
+    "cost": 0.00022,
+    "finish": "stop",
+    "input": 350,
+    "model": "openai/gpt-5.6-luna",
+    "output": 125,
+    "patch": {
+      "after": "height:84px",
+      "before": "height:99px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:99px\",\"after\":\"height:84px\"}",
+    "request_sha256": "26504268d25c0c8402a38b511dc330f1fdf2271866850cb961c3899767a5799b",
+    "seconds": 2.6941165829775855
+  },
+  "invoice-spacingA": {
+    "cached": 0,
+    "cost": 0.0005766,
+    "finish": "stop",
+    "input": 1371,
+    "model": "openai/gpt-5.6-luna",
+    "output": 195,
+    "patch": {
+      "after": "padding-top:23px",
+      "before": "padding-top:35px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-top:35px\",\"after\":\"padding-top:23px\"}",
+    "request_sha256": "1cdfc64524c2ef6a49ee23b7a65873eee406436f8ec3f0cc1e3cefa829a2e6a6",
+    "seconds": 4.238196708029136
+  },
+  "invoice-spacingB": {
+    "cached": 0,
+    "cost": 0.0006662,
+    "finish": "length",
+    "input": 259,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "5345b0b0391bc2b886f2897f5cab057de81d708abb3e52c51ec7f7ad0437c5cc",
+    "seconds": 9.277301040943712
+  },
+  "invoice-typeA": {
+    "cached": 0,
+    "cost": 0.000957,
+    "finish": "length",
+    "input": 1371,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "5969c2558d59849f8141534a8d3d08e3d9e4e06836c484647a2e3e41460a8732",
+    "seconds": 9.874754416989163
+  },
+  "invoice-typeB": {
+    "cached": 0,
+    "cost": 0.0006662,
+    "finish": "length",
+    "input": 259,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "198e6f70968a68f92b2070dea10afde4a01c7f10dc4d1e3ac80453af10f9fe0c",
+    "seconds": 7.076426625018939
+  },
+  "mail-colorA": {
+    "cached": 0,
+    "cost": 0.00049645,
+    "finish": "stop",
+    "input": 1372,
+    "model": "openai/gpt-5.6-luna",
+    "output": 128,
+    "patch": {
+      "after": "color:#332244",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#332244\"}",
+    "request_sha256": "00770c80b534e3394e6686fd56b883ff6e368b7c25f75137522316f9572b64f6",
+    "seconds": 3.917019541026093
+  },
+  "mail-colorB": {
+    "cached": 0,
+    "cost": 0.0001518,
+    "finish": "stop",
+    "input": 291,
+    "model": "openai/gpt-5.6-luna",
+    "output": 78,
+    "patch": {
+      "after": "color:#441122",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#441122\"}",
+    "request_sha256": "07f6a7310066bf8e1e9fe0e133967652dbe87a45e6950cb465625e88ad1d2993",
+    "seconds": 2.4512352920137346
+  },
+  "mail-paintA": {
+    "cached": 0,
+    "cost": 0.00044965,
+    "finish": "stop",
+    "input": 1372,
+    "model": "openai/gpt-5.6-luna",
+    "output": 89,
+    "patch": {
+      "after": "border-radius:6px",
+      "before": "border-radius:24px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:24px\",\"after\":\"border-radius:6px\"}",
+    "request_sha256": "13795930f3203ffc1768c91adc05ef6dc3cf8bf5f906d80ccde95689e68a9cd6",
+    "seconds": 3.749043041956611
+  },
+  "mail-paintB": {
+    "cached": 0,
+    "cost": 0.0006664,
+    "finish": "length",
+    "input": 260,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "f60cf9f40e183d6834256ad76b7eb326be84f42ae68144ecf8aee6ec488f5d69",
+    "seconds": 8.802229042048566
+  },
+  "mail-sizeA": {
+    "cached": 0,
+    "cost": 0.00043045,
+    "finish": "stop",
+    "input": 1372,
+    "model": "openai/gpt-5.6-luna",
+    "output": 73,
+    "patch": {
+      "after": "width:256px",
+      "before": "width:306px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:306px\",\"after\":\"width:256px\"}",
+    "request_sha256": "ed01eb2403b43768ea5f6077c531830bca0709751cf465f6500ff044b32e1088",
+    "seconds": 3.093144749989733
+  },
+  "mail-sizeB": {
+    "cached": 0,
+    "cost": 0.0001792,
+    "finish": "stop",
+    "input": 272,
+    "model": "openai/gpt-5.6-luna",
+    "output": 104,
+    "patch": {
+      "after": "width:256px",
+      "before": "width:306px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:306px\",\"after\":\"width:256px\"}",
+    "request_sha256": "f2012d6ad4c24ee7f01bfe30a4009321e6b7bccf25aacf06419e1ffab2c11230",
+    "seconds": 2.9212640409823507
+  },
+  "mail-spacingA": {
+    "cached": 0,
+    "cost": 0.00065485,
+    "finish": "stop",
+    "input": 1372,
+    "model": "openai/gpt-5.6-luna",
+    "output": 260,
+    "patch": {
+      "after": "margin-top:22px",
+      "before": "margin-top:34px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-top:34px\",\"after\":\"margin-top:22px\"}",
+    "request_sha256": "e84576fc3a32c58b698d074d1ba446acf8f4a6952f1f9011eb8a415895fbd02b",
+    "seconds": 6.1299950840184465
+  },
+  "mail-spacingB": {
+    "cached": 0,
+    "cost": 0.0003352,
+    "finish": "stop",
+    "input": 368,
+    "model": "openai/gpt-5.6-luna",
+    "output": 218,
+    "patch": {
+      "after": "margin-top:22px",
+      "before": "margin-top:34px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-top:34px\",\"after\":\"margin-top:22px\"}",
+    "request_sha256": "110151b6b6c53f9143e629fa339efbec16eca25ccdc773cac4c2312b6c0ad9b3",
+    "seconds": 3.8359571249457076
+  },
+  "mail-typeA": {
+    "cached": 0,
+    "cost": 0.00042325,
+    "finish": "stop",
+    "input": 1372,
+    "model": "openai/gpt-5.6-luna",
+    "output": 67,
+    "patch": {
+      "after": "font-size:16px",
+      "before": "font-size:23px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:23px\",\"after\":\"font-size:16px\"}",
+    "request_sha256": "b0a7c76d86aaf9d3662684f75c7993eaa4a787e30321e10c41d37d9107af1737",
+    "seconds": 2.7998578330734745
+  },
+  "mail-typeB": {
+    "cached": 0,
+    "cost": 0.0006868,
+    "finish": "length",
+    "input": 362,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "7387518b7014c91e4cc3f6f435e00e1508c23b42a5cc848c409bd30ad0c0d665",
+    "seconds": 9.33279837493319
+  },
+  "map-colorA": {
+    "cached": 0,
+    "cost": 0.00046565,
+    "finish": "stop",
+    "input": 1364,
+    "model": "openai/gpt-5.6-luna",
+    "output": 104,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "d3ca54f42e40b17928823e7ef43f1c0aa7385965d6d12537d65cf7bfe995615f",
+    "seconds": 3.6700732079334557
+  },
+  "map-colorB": {
+    "cached": 0,
+    "cost": 0.0001514,
+    "finish": "stop",
+    "input": 283,
+    "model": "openai/gpt-5.6-luna",
+    "output": 79,
+    "patch": {
+      "after": "background:#ccddee",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ccddee\"}",
+    "request_sha256": "67976073cde6f80d5889266f200f6562bf111bcb0b230031590b30b9c607287a",
+    "seconds": 3.1447308330098167
+  },
+  "map-paintA": {
+    "cached": 0,
+    "cost": 0.0004654,
+    "finish": "stop",
+    "input": 1363,
+    "model": "openai/gpt-5.6-luna",
+    "output": 104,
+    "patch": {
+      "after": "border-radius:6px",
+      "before": "border-radius:23px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:23px\",\"after\":\"border-radius:6px\"}",
+    "request_sha256": "fa7fd12013457b75ec98bc9b189503e39f9d934d4e3da08d3a1077b0c22b8a75",
+    "seconds": 5.24455558299087
+  },
+  "map-paintB": {
+    "cached": 0,
+    "cost": 0.0006646,
+    "finish": "length",
+    "input": 251,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "430f4886596e990422b66a3aa15b9e6ab1473cb19714cc511534ee634724cf5f",
+    "seconds": 8.214442583033815
+  },
+  "map-sizeA": {
+    "cached": 0,
+    "cost": 0.0004582,
+    "finish": "stop",
+    "input": 1363,
+    "model": "openai/gpt-5.6-luna",
+    "output": 98,
+    "patch": {
+      "after": "height:64px",
+      "before": "height:89px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:89px\",\"after\":\"height:64px\"}",
+    "request_sha256": "cd83f1eac65f97b17f0bd3d78a6fa48bb927afb5ebbb44f62932e469b6feeab8",
+    "seconds": 3.7894876250065863
+  },
+  "map-sizeB": {
+    "cached": 0,
+    "cost": 0.0001582,
+    "finish": "stop",
+    "input": 263,
+    "model": "openai/gpt-5.6-luna",
+    "output": 88,
+    "patch": {
+      "after": "height:64px",
+      "before": "height:89px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:89px\",\"after\":\"height:64px\"}",
+    "request_sha256": "f957d8ee7909aca25c2cb558455c13852c4a4db0eba6116ae699b177984123a9",
+    "seconds": 2.559491749969311
+  },
+  "map-spacingA": {
+    "cached": 0,
+    "cost": 0.000517,
+    "finish": "stop",
+    "input": 1363,
+    "model": "openai/gpt-5.6-luna",
+    "output": 147,
+    "patch": {
+      "after": "padding-left:13px",
+      "before": "padding-left:39px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-left:39px\",\"after\":\"padding-left:13px\"}",
+    "request_sha256": "b1614ed68f1389eb5740f89f291cf26a0615b12fb8bf4fd77682bd753ea977d6",
+    "seconds": 5.4802302500465885
+  },
+  "map-spacingB": {
+    "cached": 0,
+    "cost": 0.0002914,
+    "finish": "stop",
+    "input": 269,
+    "model": "openai/gpt-5.6-luna",
+    "output": 198,
+    "patch": {
+      "after": "padding-left:13px",
+      "before": "padding-left:39px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-left:39px\",\"after\":\"padding-left:13px\"}",
+    "request_sha256": "8058f36c676f0abf39a93aff6c0ebb9e63a975a652933d2bf4313437e4639133",
+    "seconds": 4.108525834046304
+  },
+  "map-typeA": {
+    "cached": 0,
+    "cost": 0.0007138,
+    "finish": "stop",
+    "input": 1363,
+    "model": "openai/gpt-5.6-luna",
+    "output": 311,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#ccddee"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#ccddee\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "b1e44e000ba18a03f6c5ae801ea552dda496e95d60a5c2c913d3e7069601bb55",
+    "seconds": 6.899343958008103
+  },
+  "map-typeB": {
+    "cached": 0,
+    "cost": 0.0006646,
+    "finish": "length",
+    "input": 251,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "84025530da82b471d218fba340baec3050c393c1286e2f5b719ebe98551959bd",
+    "seconds": 9.697913917014375
+  },
+  "modal-colorA": {
+    "cached": 0,
+    "cost": 0.00044835,
+    "finish": "stop",
+    "input": 1362,
+    "model": "openai/gpt-5.6-luna",
+    "output": 90,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "b648f17b3afcd2238bbae65f7875e87b627930699e130786ae13a9da006e2a21",
+    "seconds": 3.145951915998012
+  },
+  "modal-colorB": {
+    "cached": 0,
+    "cost": 0.000199,
+    "finish": "stop",
+    "input": 281,
+    "model": "openai/gpt-5.6-luna",
+    "output": 119,
+    "patch": {
+      "after": "background:#ccddee",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ccddee\"}",
+    "request_sha256": "1705162065e4486363256875ffa1b42e22a2a732228a69aca88b5f1593fbd494",
+    "seconds": 2.1974577920045704
+  },
+  "modal-paintA": {
+    "cached": 0,
+    "cost": 0.0004757,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 113,
+    "patch": {
+      "after": "border-radius:9px",
+      "before": "border-radius:21px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:21px\",\"after\":\"border-radius:9px\"}",
+    "request_sha256": "c4a9b876e4e1bc4aa726eb21c4af9997055627fa0f66579eb770411b3da2b199",
+    "seconds": 3.6170764999696985
+  },
+  "modal-paintB": {
+    "cached": 0,
+    "cost": 0.0006642,
+    "finish": "length",
+    "input": 249,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "437e2678db3296ee9f4cb50d3c556711dc470480d24fe7f5e44d2a7d93ad3c5c",
+    "seconds": 7.894144000019878
+  },
+  "modal-sizeA": {
+    "cached": 0,
+    "cost": 0.0005165,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 147,
+    "patch": {
+      "after": "height:76px",
+      "before": "height:95px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:95px\",\"after\":\"height:76px\"}",
+    "request_sha256": "0ce4a1d20418981c8e6df53a2eafddc1cd2e6f6492b3ce1838e057dc9b7812b7",
+    "seconds": 4.9706788749899715
+  },
+  "modal-sizeB": {
+    "cached": 0,
+    "cost": 0.0002366,
+    "finish": "stop",
+    "input": 319,
+    "model": "openai/gpt-5.6-luna",
+    "output": 144,
+    "patch": {
+      "after": "height:76px",
+      "before": "height:95px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:95px\",\"after\":\"height:76px\"}",
+    "request_sha256": "d09bbcd7711304f5a77dc9ac19b77332134e4a5dead86f98547a68591aa7a4c6",
+    "seconds": 3.614649874973111
+  },
+  "modal-spacingA": {
+    "cached": 0,
+    "cost": 0.0006485,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 257,
+    "patch": {
+      "after": "padding-top:19px",
+      "before": "padding-top:38px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-top:38px\",\"after\":\"padding-top:19px\"}",
+    "request_sha256": "c4a3c966737d7a1cee8221f2cbd9b6e1c396763a94f179aca6375386c4ccb71c",
+    "seconds": 6.15196587506216
+  },
+  "modal-spacingB": {
+    "cached": 0,
+    "cost": 0.0006642,
+    "finish": "length",
+    "input": 249,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "f9b1ac8f4a7297b9756db4081f8de2267e23b5b422b38e46f9c2278f965c0584",
+    "seconds": 7.6465106250252575
+  },
+  "modal-typeA": {
+    "cached": 0,
+    "cost": 0.0008885,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 457,
+    "patch": {
+      "after": "padding-top:13px",
+      "before": "padding-top:19px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-top:19px\",\"after\":\"padding-top:13px\"}",
+    "request_sha256": "ae1520ccd134f33bdf3d8f8560807e72255c81a3a19d6959c1887adb79eb27b1",
+    "seconds": 9.086810749955475
+  },
+  "modal-typeB": {
+    "cached": 0,
+    "cost": 0.0006642,
+    "finish": "length",
+    "input": 249,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "94773a23a857bdb59c8d32f719ac0ed88dcfaf3d8cdc13758858299f3596c83e",
+    "seconds": 8.034633167088032
+  },
+  "player-colorA": {
+    "cached": 0,
+    "cost": 0.00095625,
+    "finish": "length",
+    "input": 1368,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"",
+    "request_sha256": "7996e413ed57428d0292bfbfbd1d6b7e44b238a35b79143b47dafb9ab0ce1403",
+    "seconds": 10.402925375034101
+  },
+  "player-colorB": {
+    "cached": 0,
+    "cost": 0.000169,
+    "finish": "stop",
+    "input": 287,
+    "model": "openai/gpt-5.6-luna",
+    "output": 93,
+    "patch": {
+      "after": "color:#331155",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#331155\"}",
+    "request_sha256": "7be2ba22b08022126ec239c29281be4a61a8fff073c4e3e923d12d91b5ebde65",
+    "seconds": 2.7818661249475554
+  },
+  "player-paintA": {
+    "cached": 0,
+    "cost": 0.00055305,
+    "finish": "stop",
+    "input": 1368,
+    "model": "openai/gpt-5.6-luna",
+    "output": 176,
+    "patch": {
+      "after": "border-radius:8px",
+      "before": "border-radius:18px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:18px\",\"after\":\"border-radius:8px\"}",
+    "request_sha256": "966c4b88766cf5fea471bc9dc640a46b16caa568e6cdb763f21b3edfc8943496",
+    "seconds": 5.546446791035123
+  },
+  "player-paintB": {
+    "cached": 0,
+    "cost": 0.0006656,
+    "finish": "length",
+    "input": 256,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "43836b2da0ab86ba65242785770bebaf121bf41ea04c2b6df0ad6219c8ca0986",
+    "seconds": 10.292544916970655
+  },
+  "player-sizeA": {
+    "cached": 0,
+    "cost": 0.00045345,
+    "finish": "stop",
+    "input": 1368,
+    "model": "openai/gpt-5.6-luna",
+    "output": 93,
+    "patch": {
+      "after": "width:262px",
+      "before": "width:308px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:308px\",\"after\":\"width:262px\"}",
+    "request_sha256": "e9ff5dcf1f02a84c278e9647828eafaea459b41cc0303678585862ffe7f675be",
+    "seconds": 3.45339908299502
+  },
+  "player-sizeB": {
+    "cached": 0,
+    "cost": 0.0002624,
+    "finish": "stop",
+    "input": 268,
+    "model": "openai/gpt-5.6-luna",
+    "output": 174,
+    "patch": {
+      "after": "width:262px",
+      "before": "width:308px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:308px\",\"after\":\"width:262px\"}",
+    "request_sha256": "b290b5ad2018a6e48272d52995fe4cfe397c386d818708f6894c3bb71b6245d5",
+    "seconds": 3.9168848749250174
+  },
+  "player-spacingA": {
+    "cached": 0,
+    "cost": 0.00049665,
+    "finish": "stop",
+    "input": 1368,
+    "model": "openai/gpt-5.6-luna",
+    "output": 129,
+    "patch": {
+      "after": "margin-left:24px",
+      "before": "margin-left:36px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:36px\",\"after\":\"margin-left:24px\"}",
+    "request_sha256": "579d4fb4978d3abaf810a695752166b48d86af0cce022c1716ddd4f1de0f99e6",
+    "seconds": 2.999875499983318
+  },
+  "player-spacingB": {
+    "cached": 0,
+    "cost": 0.0002504,
+    "finish": "stop",
+    "input": 268,
+    "model": "openai/gpt-5.6-luna",
+    "output": 164,
+    "patch": {
+      "after": "margin-left:24px",
+      "before": "margin-left:36px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:36px\",\"after\":\"margin-left:24px\"}",
+    "request_sha256": "438f286a09e184c92b415e8f8b7ed6098f19db81051e970373149df0cff74703",
+    "seconds": 3.600996583001688
+  },
+  "player-typeA": {
+    "cached": 0,
+    "cost": 0.00079425,
+    "finish": "stop",
+    "input": 1368,
+    "model": "openai/gpt-5.6-luna",
+    "output": 377,
+    "patch": {
+      "after": "padding:4px",
+      "before": "padding:6px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding:6px\",\"after\":\"padding:4px\"}",
+    "request_sha256": "45d8dfb84de06b3dae765cc3ea5cdcf6fed51d5d9a09859aa35ce6bd66c1b3ae",
+    "seconds": 6.992774167098105
+  },
+  "player-typeB": {
+    "cached": 0,
+    "cost": 0.0003516,
+    "finish": "stop",
+    "input": 300,
+    "model": "openai/gpt-5.6-luna",
+    "output": 243,
+    "patch": {
+      "after": "padding:4px",
+      "before": "padding:6px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding:6px\",\"after\":\"padding:4px\"}",
+    "request_sha256": "7d31d3a19afff35be4209dc24f4c24847159391b17967713960ac28894327d69",
+    "seconds": 3.431642625015229
+  },
+  "report-colorA": {
+    "cached": 0,
+    "cost": 0.0006344,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 244,
+    "patch": {
+      "after": "color:#185a4a",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#185a4a\"}",
+    "request_sha256": "7cc20def42d7cc7dec5cd85c8393e8e43183608cce20530934c1b84b4e8f7333",
+    "seconds": 6.6627952919807285
+  },
+  "report-colorB": {
+    "cached": 0,
+    "cost": 0.0001508,
+    "finish": "stop",
+    "input": 286,
+    "model": "openai/gpt-5.6-luna",
+    "output": 78,
+    "patch": {
+      "after": "color:#114433",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#114433\"}",
+    "request_sha256": "28fa33d9e074b4af28bc548b378f094ce48575cea1c19ded393aa3d313cac71d",
+    "seconds": 2.5746999999973923
+  },
+  "report-paintA": {
+    "cached": 0,
+    "cost": 0.0004136,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 60,
+    "patch": {
+      "after": "border-radius:0px",
+      "before": "border-radius:20px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:20px\",\"after\":\"border-radius:0px\"}",
+    "request_sha256": "a3fcf640400dd2a9f7b62a20e4e7aca2a5c2d9ef7452804e13ef7efad454300e",
+    "seconds": 3.2635673329932615
+  },
+  "report-paintB": {
+    "cached": 0,
+    "cost": 0.0006654,
+    "finish": "length",
+    "input": 255,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "1063d8bc73a665526df8f2a11ab1780645687ea8d43df4261cd84c84783d8533",
+    "seconds": 8.931267708074301
+  },
+  "report-sizeA": {
+    "cached": 0,
+    "cost": 0.0004604,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 99,
+    "patch": {
+      "after": "width:268px",
+      "before": "width:310px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:310px\",\"after\":\"width:268px\"}",
+    "request_sha256": "2e0cb01dee8d1e32091f2143c398d0ede4f71dd192365a3ce433a5b063297b32",
+    "seconds": 4.114467874984257
+  },
+  "report-sizeB": {
+    "cached": 0,
+    "cost": 0.0001158,
+    "finish": "stop",
+    "input": 267,
+    "model": "openai/gpt-5.6-luna",
+    "output": 52,
+    "patch": {
+      "after": "width:268px",
+      "before": "width:310px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:310px\",\"after\":\"width:268px\"}",
+    "request_sha256": "0fb1ebdf7658de45c4a0e678ea4db872f14d294af959fcc192117f09b1a0928c",
+    "seconds": 2.350582915940322
+  },
+  "report-spacingA": {
+    "cached": 0,
+    "cost": 0.000602,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 217,
+    "patch": {
+      "after": "margin-top:26px",
+      "before": "margin-top:38px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-top:38px\",\"after\":\"margin-top:26px\"}",
+    "request_sha256": "6c6bceec1300aa9403bade5451ea0633f84738dcef09ae093e2ec22a1f940c2e",
+    "seconds": 5.412951207952574
+  },
+  "report-spacingB": {
+    "cached": 0,
+    "cost": 0.0005734,
+    "finish": "stop",
+    "input": 347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 420,
+    "patch": {
+      "after": "margin-top:26px",
+      "before": "margin-top:38px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-top:38px\",\"after\":\"margin-top:26px\"}",
+    "request_sha256": "2b1f32a384da46bb76b9c469677863b0f9c0c6acd1f9d60c2188456e1ea93130",
+    "seconds": 7.016732665942982
+  },
+  "report-typeA": {
+    "cached": 0,
+    "cost": 0.0005348,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 161,
+    "patch": {
+      "after": "font-size:16px",
+      "before": "font-size:21px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:21px\",\"after\":\"font-size:16px\"}",
+    "request_sha256": "43060aa774047833d2b9115422e2871e0f1698372ecba1dd028cbcb71030729d",
+    "seconds": 4.622549292049371
+  },
+  "report-typeB": {
+    "cached": 0,
+    "cost": 0.0006838,
+    "finish": "length",
+    "input": 347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "2859a61cd41ee2e0196f95385f4730c440338e47b483a4f1c34aff3bfb98c293",
+    "seconds": 8.560233250027522
+  },
+  "search-colorA": {
+    "cached": 0,
+    "cost": 0.0004727,
+    "finish": "stop",
+    "input": 1349,
+    "model": "openai/gpt-5.6-luna",
+    "output": 113,
+    "patch": {
+      "after": "background:#ffecb3",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ffecb3\"}",
+    "request_sha256": "92e17fb86ca2fd5fda7b6f0b89ff5706c90f877df0124e868078280715b5fd85",
+    "seconds": 4.167557333945297
+  },
+  "search-colorB": {
+    "cached": 0,
+    "cost": 0.000188,
+    "finish": "stop",
+    "input": 268,
+    "model": "openai/gpt-5.6-luna",
+    "output": 112,
+    "patch": {
+      "after": "background:#ffeebb",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ffeebb\"}",
+    "request_sha256": "f05922f2bf4af0e24f501c5f94d4ab33c62c7b9de71f14aebf29416108b45b77",
+    "seconds": 3.245881416951306
+  },
+  "search-paintA": {
+    "cached": 0,
+    "cost": 0.00047485,
+    "finish": "stop",
+    "input": 1348,
+    "model": "openai/gpt-5.6-luna",
+    "output": 115,
+    "patch": {
+      "after": "border-radius:6px",
+      "before": "border-radius:23px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:23px\",\"after\":\"border-radius:6px\"}",
+    "request_sha256": "de02f1c92c83fc7296fa62cdf2739879c9075ab57d1fba4531c56afb23f9b431",
+    "seconds": 3.6585258749546483
+  },
+  "search-paintB": {
+    "cached": 0,
+    "cost": 0.0005776,
+    "finish": "stop",
+    "input": 236,
+    "model": "openai/gpt-5.6-luna",
+    "output": 442,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#ffeebb"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#ffeebb\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "09c2db90888a25692071a848eade1855169e223c15f7a4ab4c6a4525d1b63ee1",
+    "seconds": 6.7986372919986024
+  },
+  "search-sizeA": {
+    "cached": 0,
+    "cost": 0.00044125,
+    "finish": "stop",
+    "input": 1348,
+    "model": "openai/gpt-5.6-luna",
+    "output": 87,
+    "patch": {
+      "after": "height:80px",
+      "before": "height:97px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:97px\",\"after\":\"height:80px\"}",
+    "request_sha256": "6cb38fdc53354e773e2a17127bb5d51166bfc1fbeb82e30f19f89d5315f82cbe",
+    "seconds": 3.8003307919716462
+  },
+  "search-sizeB": {
+    "cached": 0,
+    "cost": 0.0001722,
+    "finish": "stop",
+    "input": 321,
+    "model": "openai/gpt-5.6-luna",
+    "output": 90,
+    "patch": {
+      "after": "height:80px",
+      "before": "height:97px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:97px\",\"after\":\"height:80px\"}",
+    "request_sha256": "1005abdfb8ffd292d263f4bc2d911dbf71250bae2d53ba3bd5da71118b6958fa",
+    "seconds": 2.628096209024079
+  },
+  "search-spacingA": {
+    "cached": 0,
+    "cost": 0.00051205,
+    "finish": "stop",
+    "input": 1348,
+    "model": "openai/gpt-5.6-luna",
+    "output": 146,
+    "patch": {
+      "after": "padding-left:20px",
+      "before": "padding-left:40px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-left:40px\",\"after\":\"padding-left:20px\"}",
+    "request_sha256": "3c617f0d95837bfbea67bd0ce33a3ef3fab06f0fe75ae8a72076ef60a78e3e74",
+    "seconds": 4.056815083953552
+  },
+  "search-spacingB": {
+    "cached": 0,
+    "cost": 0.00058,
+    "finish": "stop",
+    "input": 266,
+    "model": "openai/gpt-5.6-luna",
+    "output": 439,
+    "patch": {
+      "after": "padding-left:21px",
+      "before": "padding-left:40px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-left:40px\",\"after\":\"padding-left:21px\"}",
+    "request_sha256": "818d8729fd076e82b1dc1ecf324448cf3fb89b18e2a614005aec8647a47ddffd",
+    "seconds": 7.165170666994527
+  },
+  "search-typeA": {
+    "cached": 0,
+    "cost": 0.00095125,
+    "finish": "length",
+    "input": 1348,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "900e4711b19a94074a2c9ee1337fe5c47eb593c3a0aa042f73061280ccf1070f",
+    "seconds": 9.771256958018057
+  },
+  "search-typeB": {
+    "cached": 0,
+    "cost": 0.0006616,
+    "finish": "length",
+    "input": 236,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "a04aeda3d444a51665e1e256e8d254f38216f4a9cbf827751cc60c92fa3aea91",
+    "seconds": 6.998896040953696
+  },
+  "settings-colorA": {
+    "cached": 0,
+    "cost": 0.0005189,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 149,
+    "patch": {
+      "after": "color:#331166",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#331166\"}",
+    "request_sha256": "7dd9a59be6321a763b4b71ae8f1e3a0a13150c97a733540246486f9fd2e5667a",
+    "seconds": 4.318657625000924
+  },
+  "settings-colorB": {
+    "cached": 0,
+    "cost": 0.0001496,
+    "finish": "stop",
+    "input": 280,
+    "model": "openai/gpt-5.6-luna",
+    "output": 78,
+    "patch": {
+      "after": "color:#331155",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#331155\"}",
+    "request_sha256": "3b4c209892e51bcc6a1ba5a7b645b4c8b96d61dc2db15d4d025b5a329a0b360d",
+    "seconds": 2.8077541668899357
+  },
+  "settings-paintA": {
+    "cached": 0,
+    "cost": 0.0004709,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 109,
+    "patch": {
+      "after": "border-radius:8px",
+      "before": "border-radius:20px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:20px\",\"after\":\"border-radius:8px\"}",
+    "request_sha256": "17dc868b838bde82e5aca902ced19d4db0b7fe6d24efa0fe2e329de8e843e53e",
+    "seconds": 3.8934399160789326
+  },
+  "settings-paintB": {
+    "cached": 0,
+    "cost": 0.0006642,
+    "finish": "length",
+    "input": 249,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "731163cd17e13aff93e4e57fee9e681b9be638004b40356b2588808333b16715",
+    "seconds": 8.524175542057492
+  },
+  "settings-sizeA": {
+    "cached": 0,
+    "cost": 0.0004265,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 72,
+    "patch": {
+      "after": "width:244px",
+      "before": "width:302px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:302px\",\"after\":\"width:244px\"}",
+    "request_sha256": "8da214e3d83663ad143eff0c868f7f9dd03ac4dd1e6c8d6f95f0af0aedf3d884",
+    "seconds": 3.175520792021416
+  },
+  "settings-sizeB": {
+    "cached": 0,
+    "cost": 0.000225,
+    "finish": "stop",
+    "input": 261,
+    "model": "openai/gpt-5.6-luna",
+    "output": 144,
+    "patch": {
+      "after": "width:244px",
+      "before": "width:302px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:302px\",\"after\":\"width:244px\"}",
+    "request_sha256": "ada7d6ffbd8828344f37d6d6ea54fa7097a12c706c0525fb8027a02f8cbae940",
+    "seconds": 3.3207738749915734
+  },
+  "settings-spacingA": {
+    "cached": 0,
+    "cost": 0.0009545,
+    "finish": "length",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "67e99fc490a3cfec379296627950e907ac2383021a31ec759bc3adc52be32448",
+    "seconds": 9.474137875018641
+  },
+  "settings-spacingB": {
+    "cached": 0,
+    "cost": 0.0004666,
+    "finish": "stop",
+    "input": 317,
+    "model": "openai/gpt-5.6-luna",
+    "output": 336,
+    "patch": {
+      "after": "margin-top:18px",
+      "before": "margin-top:37px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-top:37px\",\"after\":\"margin-top:18px\"}",
+    "request_sha256": "921fafd309de0d4ab3fb2baab40506309163537b2f40dfacb8ffab5c29c4ffda",
+    "seconds": 5.519353292067535
+  },
+  "settings-typeA": {
+    "cached": 0,
+    "cost": 0.0006701,
+    "finish": "stop",
+    "input": 1361,
+    "model": "openai/gpt-5.6-luna",
+    "output": 275,
+    "patch": {
+      "after": "padding:4px",
+      "before": "padding:6px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding:6px\",\"after\":\"padding:4px\"}",
+    "request_sha256": "def3cb3dd93d753c0bce69b63b5bc92105fdd4a6a2f1372ac60488e0ea5114d1",
+    "seconds": 5.362623875029385
+  },
+  "settings-typeB": {
+    "cached": 0,
+    "cost": 0.0003318,
+    "finish": "stop",
+    "input": 315,
+    "model": "openai/gpt-5.6-luna",
+    "output": 224,
+    "patch": {
+      "after": "padding:4px",
+      "before": "padding:6px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding:6px\",\"after\":\"padding:4px\"}",
+    "request_sha256": "e6318572891aa213ea05c57ed472d312c25860786efa7b329bbd05591e6054b7",
+    "seconds": 3.371867625042796
+  },
+  "status-colorA": {
+    "cached": 0,
+    "cost": 0.00067265,
+    "finish": "stop",
+    "input": 1352,
+    "model": "openai/gpt-5.6-luna",
+    "output": 279,
+    "patch": {
+      "after": "background:#ffe8ad",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ffe8ad\"}",
+    "request_sha256": "4f3e4d06e7539b3edc76fc3bccd88e237297ac306bb05540a456020a9fb103bb",
+    "seconds": 6.7893103340175
+  },
+  "status-colorB": {
+    "cached": 0,
+    "cost": 0.0001526,
+    "finish": "stop",
+    "input": 271,
+    "model": "openai/gpt-5.6-luna",
+    "output": 82,
+    "patch": {
+      "after": "background:#ffeebb",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ffeebb\"}",
+    "request_sha256": "17b69148376d79211a316f7849f3b1be080d650f333574975660d0b3ce2b49f8",
+    "seconds": 3.3197330000111833
+  },
+  "status-paintA": {
+    "cached": 0,
+    "cost": 0.0005116,
+    "finish": "stop",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 145,
+    "patch": {
+      "after": "border-radius:6px",
+      "before": "border-radius:21px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:21px\",\"after\":\"border-radius:6px\"}",
+    "request_sha256": "a9150346ff7477381627b2e6a949e6251c8de72407524ed013238b70e614ebab",
+    "seconds": 4.358466124976985
+  },
+  "status-paintB": {
+    "cached": 0,
+    "cost": 0.0005026,
+    "finish": "stop",
+    "input": 239,
+    "model": "openai/gpt-5.6-luna",
+    "output": 379,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#ffeebb"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#ffeebb\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "92d1cf6393baa5d691660306549b3acd0f30c4f1c33879994b9b3f28cd452608",
+    "seconds": 6.5033335000043735
+  },
+  "status-sizeA": {
+    "cached": 0,
+    "cost": 0.000568,
+    "finish": "stop",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 192,
+    "patch": {
+      "after": "height:92px",
+      "before": "height:103px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:103px\",\"after\":\"height:92px\"}",
+    "request_sha256": "55c837ad0603cf7fb80eea15af4db4e155417420d4abbfe7e418307d1c048123",
+    "seconds": 6.413695250055753
+  },
+  "status-sizeB": {
+    "cached": 0,
+    "cost": 0.0002246,
+    "finish": "stop",
+    "input": 277,
+    "model": "openai/gpt-5.6-luna",
+    "output": 141,
+    "patch": {
+      "after": "height:92px",
+      "before": "height:103px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:103px\",\"after\":\"height:92px\"}",
+    "request_sha256": "792f9798c7142d9c330146d460a25fd4346ca8bd8212c0a6315ef087c2fd85f0",
+    "seconds": 2.2128804579842836
+  },
+  "status-spacingA": {
+    "cached": 0,
+    "cost": 0.0006196,
+    "finish": "stop",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 235,
+    "patch": {
+      "after": "padding-top:27px",
+      "before": "padding-top:39px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-top:39px\",\"after\":\"padding-top:27px\"}",
+    "request_sha256": "ce18917f9e46c0be5e1d1aaf67b57b6d1f775fac7bc6d6c9f1f16d3959adedd9",
+    "seconds": 5.367035332950763
+  },
+  "status-spacingB": {
+    "cached": 0,
+    "cost": 0.0006622,
+    "finish": "length",
+    "input": 239,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "b4a0f3cc1c221e8e554ce4a630a2631a215faa3ccf15fe4897a06085e9df45e9",
+    "seconds": 11.053460541996174
+  },
+  "status-typeA": {
+    "cached": 0,
+    "cost": 0.0005956,
+    "finish": "stop",
+    "input": 1351,
+    "model": "openai/gpt-5.6-luna",
+    "output": 215,
+    "patch": {
+      "after": "padding-top:21px",
+      "before": "padding-top:27px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-top:27px\",\"after\":\"padding-top:21px\"}",
+    "request_sha256": "405e871a1cb957ef03644aa10946e7e93ef15a8e66c691b73abc338d5432d8b4",
+    "seconds": 4.3590638330206275
+  },
+  "status-typeB": {
+    "cached": 0,
+    "cost": 0.0006622,
+    "finish": "length",
+    "input": 239,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "c8ab1d194df8a5048fa0330816e24624018c2a916a800411e076999abd193b9f",
+    "seconds": 9.357262167031877
+  },
+  "stock-colorA": {
+    "cached": 0,
+    "cost": 0.0005504,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 174,
+    "patch": {
+      "after": "color:#164c3b",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#164c3b\"}",
+    "request_sha256": "43e190126e98df71a5014d44ede1235f10e723a4e4bd0b9a94ad38b0b656bab5",
+    "seconds": 5.373928542016074
+  },
+  "stock-colorB": {
+    "cached": 0,
+    "cost": 0.000134,
+    "finish": "stop",
+    "input": 286,
+    "model": "openai/gpt-5.6-luna",
+    "output": 64,
+    "patch": {
+      "after": "color:#114433",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#114433\"}",
+    "request_sha256": "d463291c33b6918076248ec580686b87b479cdfe12c9d846240207e7b6fd16d6",
+    "seconds": 2.6908254160080105
+  },
+  "stock-paintA": {
+    "cached": 0,
+    "cost": 0.0004544,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 94,
+    "patch": {
+      "after": "border-radius:0px",
+      "before": "border-radius:18px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:18px\",\"after\":\"border-radius:0px\"}",
+    "request_sha256": "337bb6434fd15a5b1a8ff99ea9413e39192e7ed88b32fdb21d92bc54346863cd",
+    "seconds": 3.933040500036441
+  },
+  "stock-paintB": {
+    "cached": 0,
+    "cost": 0.0006654,
+    "finish": "length",
+    "input": 255,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "0f4cb3ddb0c873a3c73db34f609266ac83f763366873b9df50aa384e7c9cb914",
+    "seconds": 10.176065209088847
+  },
+  "stock-sizeA": {
+    "cached": 0,
+    "cost": 0.0004592,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 98,
+    "patch": {
+      "after": "width:214px",
+      "before": "width:292px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:292px\",\"after\":\"width:214px\"}",
+    "request_sha256": "86bda919ae0b88b53042894d5bbc98667d03edf8414a074336661146e30afa81",
+    "seconds": 4.264672875055112
+  },
+  "stock-sizeB": {
+    "cached": 0,
+    "cost": 0.000129,
+    "finish": "stop",
+    "input": 267,
+    "model": "openai/gpt-5.6-luna",
+    "output": 63,
+    "patch": {
+      "after": "width:214px",
+      "before": "width:292px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:292px\",\"after\":\"width:214px\"}",
+    "request_sha256": "53e6125fd9194a0d4270e369f87e6b21e56791424f5c0c3f7424382a72a645be",
+    "seconds": 2.736607249942608
+  },
+  "stock-spacingA": {
+    "cached": 0,
+    "cost": 0.000482,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 117,
+    "patch": {
+      "after": "margin-left:8px",
+      "before": "margin-left:34px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:34px\",\"after\":\"margin-left:8px\"}",
+    "request_sha256": "f757bd171a39862a9f589a7b9cf8f4b2d3a89888e4ff56358cc2ea640c8ab5a3",
+    "seconds": 4.531165291089565
+  },
+  "stock-spacingB": {
+    "cached": 0,
+    "cost": 0.0001494,
+    "finish": "stop",
+    "input": 267,
+    "model": "openai/gpt-5.6-luna",
+    "output": 80,
+    "patch": {
+      "after": "margin-left:8px",
+      "before": "margin-left:34px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:34px\",\"after\":\"margin-left:8px\"}",
+    "request_sha256": "33d611cdc74498777ff0239ad25880d41d7fdc86fb5c24b03c7707c1eb6f1626",
+    "seconds": 2.9338988329982385
+  },
+  "stock-typeA": {
+    "cached": 0,
+    "cost": 0.0004148,
+    "finish": "stop",
+    "input": 1367,
+    "model": "openai/gpt-5.6-luna",
+    "output": 61,
+    "patch": {
+      "after": "font-size:16px",
+      "before": "font-size:21px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:21px\",\"after\":\"font-size:16px\"}",
+    "request_sha256": "d25dd8bbea5189699a6cfa795f7d977a2c619e0c409176247cb45f2dca208ce3",
+    "seconds": 3.8527819589944556
+  },
+  "stock-typeB": {
+    "cached": 0,
+    "cost": 0.0006836,
+    "finish": "length",
+    "input": 346,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "b747147daf1e2bb7c034f1fbc4cecf76e459ee0fd0ff0dee16307c09a5a94a45",
+    "seconds": 8.117606792016886
+  },
+  "terminal-colorA": {
+    "cached": 0,
+    "cost": 0.0006702,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 278,
+    "patch": {
+      "after": "color:#3b145f",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#3b145f\"}",
+    "request_sha256": "96812df20547852c571687489d3096c3d9780f62bb8159406a77338b93d1cba5",
+    "seconds": 6.320412333006971
+  },
+  "terminal-colorB": {
+    "cached": 0,
+    "cost": 0.0001552,
+    "finish": "stop",
+    "input": 266,
+    "model": "openai/gpt-5.6-luna",
+    "output": 85,
+    "patch": {
+      "after": "color:#331155",
+      "before": "color:#993322"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"color:#993322\",\"after\":\"color:#331155\"}",
+    "request_sha256": "21eaf1afbc357daa5d6a0c14148d2a8b708b6a84326c36e7a44dce5059ae4582",
+    "seconds": 2.612690332927741
+  },
+  "terminal-paintA": {
+    "cached": 0,
+    "cost": 0.000477,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 117,
+    "patch": {
+      "after": "border-radius:8px",
+      "before": "border-radius:22px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:22px\",\"after\":\"border-radius:8px\"}",
+    "request_sha256": "35ef1f0dff7afeb44c59bbe625963099e3c24ec6ae3e17ba82f8315e44c28b08",
+    "seconds": 3.5910738749662414
+  },
+  "terminal-paintB": {
+    "cached": 0,
+    "cost": 0.0006614,
+    "finish": "length",
+    "input": 235,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "1b5f5d0d790206e531766d5a5cacfdb34ce36628b26154fad9e2448005cce367",
+    "seconds": 8.697086000000127
+  },
+  "terminal-sizeA": {
+    "cached": 0,
+    "cost": 0.0004218,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 71,
+    "patch": {
+      "after": "width:226px",
+      "before": "width:296px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:296px\",\"after\":\"width:226px\"}",
+    "request_sha256": "5133df7419ac42aa68f1c204bdf56136122e748376931b0929bcaad7c403f0ec",
+    "seconds": 4.2929937079316005
+  },
+  "terminal-sizeB": {
+    "cached": 0,
+    "cost": 0.0001598,
+    "finish": "stop",
+    "input": 247,
+    "model": "openai/gpt-5.6-luna",
+    "output": 92,
+    "patch": {
+      "after": "width:226px",
+      "before": "width:296px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"width:296px\",\"after\":\"width:226px\"}",
+    "request_sha256": "17350914bd89fdeecb8948a7ade90a8262855fa3a0abe1355d2311756be9acfe",
+    "seconds": 2.8796885419869795
+  },
+  "terminal-spacingA": {
+    "cached": 0,
+    "cost": 0.000465,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 107,
+    "patch": {
+      "after": "margin-left:12px",
+      "before": "margin-left:38px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:38px\",\"after\":\"margin-left:12px\"}",
+    "request_sha256": "0c2dd6233b0a65ca4a3a48085737cd938e481c535c1535e47678c56ed74b3a9f",
+    "seconds": 3.9132739999331534
+  },
+  "terminal-spacingB": {
+    "cached": 0,
+    "cost": 0.0001502,
+    "finish": "stop",
+    "input": 247,
+    "model": "openai/gpt-5.6-luna",
+    "output": 84,
+    "patch": {
+      "after": "margin-left:12px",
+      "before": "margin-left:38px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"margin-left:38px\",\"after\":\"margin-left:12px\"}",
+    "request_sha256": "eb656b6f3efb8b4ccc198bd0c271063a072ba5943160a33201b812674372de6e",
+    "seconds": 2.8524675000226125
+  },
+  "terminal-typeA": {
+    "cached": 0,
+    "cost": 0.0006054,
+    "finish": "stop",
+    "input": 1347,
+    "model": "openai/gpt-5.6-luna",
+    "output": 224,
+    "patch": {
+      "after": "font-size:18px",
+      "before": "font-size:22px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:22px\",\"after\":\"font-size:18px\"}",
+    "request_sha256": "d457e7bb18897f0840f755afdbb981a2329dece696fdde1be3cdadfc7bd4cd70",
+    "seconds": 4.661951999994926
+  },
+  "terminal-typeB": {
+    "cached": 0,
+    "cost": 0.0003532,
+    "finish": "stop",
+    "input": 272,
+    "model": "openai/gpt-5.6-luna",
+    "output": 249,
+    "patch": {
+      "after": "font-size:18px",
+      "before": "font-size:22px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"font-size:22px\",\"after\":\"font-size:18px\"}",
+    "request_sha256": "04e38e7cfb593bc9e21a553542efee630dba4ed3bc10f3cb0f8602a63797ddcb",
+    "seconds": 4.764685750007629
+  },
+  "thread-colorA": {
+    "cached": 0,
+    "cost": 0.0008451,
+    "finish": "stop",
+    "input": 1365,
+    "model": "openai/gpt-5.6-luna",
+    "output": 420,
+    "patch": {
+      "after": "background:#ffebb8",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ffebb8\"}",
+    "request_sha256": "eece7fab66bc692e82c0884958d2fa812a23cbc21d307c10f84c179872fed5db",
+    "seconds": 9.47496725001838
+  },
+  "thread-colorB": {
+    "cached": 0,
+    "cost": 0.0001732,
+    "finish": "stop",
+    "input": 284,
+    "model": "openai/gpt-5.6-luna",
+    "output": 97,
+    "patch": {
+      "after": "background:#ffeebb",
+      "before": "background:#eebbaa"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#eebbaa\",\"after\":\"background:#ffeebb\"}",
+    "request_sha256": "86665f49a31f1d70f2aab35b5cce675537cf570464c89f192cdad480b4c0fd11",
+    "seconds": 2.728952749981545
+  },
+  "thread-paintA": {
+    "cached": 0,
+    "cost": 0.00051125,
+    "finish": "stop",
+    "input": 1364,
+    "model": "openai/gpt-5.6-luna",
+    "output": 142,
+    "patch": {
+      "after": "border-radius:6px",
+      "before": "border-radius:19px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"border-radius:19px\",\"after\":\"border-radius:6px\"}",
+    "request_sha256": "4ac070e8eb283b05c089d4b3cee1394d8248b08c6c2b24999f1e79df3c719403",
+    "seconds": 4.263506249990314
+  },
+  "thread-paintB": {
+    "cached": 0,
+    "cost": 0.0004092,
+    "finish": "stop",
+    "input": 252,
+    "model": "openai/gpt-5.6-luna",
+    "output": 299,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#ffeebb"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#ffeebb\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "60850f691834a2abfc9b3dcd3ae2f95d4d896177719dc189b0c1832659fe396d",
+    "seconds": 4.876319124945439
+  },
+  "thread-sizeA": {
+    "cached": 0,
+    "cost": 0.00049205,
+    "finish": "stop",
+    "input": 1364,
+    "model": "openai/gpt-5.6-luna",
+    "output": 126,
+    "patch": {
+      "after": "height:56px",
+      "before": "height:85px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:85px\",\"after\":\"height:56px\"}",
+    "request_sha256": "e3adb9fbe544d0b23ea8e71faf622237f07e261286f79f451d9359134ee3c020",
+    "seconds": 4.698900874936953
+  },
+  "thread-sizeB": {
+    "cached": 0,
+    "cost": 0.0001892,
+    "finish": "stop",
+    "input": 352,
+    "model": "openai/gpt-5.6-luna",
+    "output": 99,
+    "patch": {
+      "after": "height:56px",
+      "before": "height:85px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"height:85px\",\"after\":\"height:56px\"}",
+    "request_sha256": "27457bda6376ec8a2bca0ca8fa4d3ddc2af90544541f36ebf5bb6e7cb37ea21a",
+    "seconds": 3.1677432090509683
+  },
+  "thread-spacingA": {
+    "cached": 0,
+    "cost": 0.00059765,
+    "finish": "stop",
+    "input": 1364,
+    "model": "openai/gpt-5.6-luna",
+    "output": 214,
+    "patch": {
+      "after": "padding-left:10px",
+      "before": "padding-left:35px"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"padding-left:35px\",\"after\":\"padding-left:10px\"}",
+    "request_sha256": "21c8cfb7a0c3e3b994d642c7b8d9f66c1c640809a5890a9d659968f6fe2147c2",
+    "seconds": 4.2535593749489635
+  },
+  "thread-spacingB": {
+    "cached": 0,
+    "cost": 0.0006648,
+    "finish": "length",
+    "input": 252,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "",
+    "request_sha256": "a01d4a8a9ee795148038ee3dcaff3093f41f1be7c1471f6b0b9d5aadad5e2405",
+    "seconds": 10.256784791941755
+  },
+  "thread-typeA": {
+    "cached": 0,
+    "cost": 0.00095525,
+    "finish": "length",
+    "input": 1364,
+    "model": "openai/gpt-5.6-luna",
+    "output": 512,
+    "patch": null,
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"line-height:35px\",\"after\":\"line-height:23",
+    "request_sha256": "eee504ae837a5c12208f9f852f6b38a37dfc0db63ae1a351af9c0734515ad23b",
+    "seconds": 11.354479040950537
+  },
+  "thread-typeB": {
+    "cached": 0,
+    "cost": 0.0003,
+    "finish": "stop",
+    "input": 252,
+    "model": "openai/gpt-5.6-luna",
+    "output": 208,
+    "patch": {
+      "after": "background:#cfe8f2",
+      "before": "background:#ffeebb"
+    },
+    "provider": "OpenAI",
+    "raw": "{\"before\":\"background:#ffeebb\",\"after\":\"background:#cfe8f2\"}",
+    "request_sha256": "40b097296d75b23b9f7e85cbe8aea0ae9d697aaa04a0d4bca7d3d29f0e1d7165",
+    "seconds": 3.3786481249844655
+  }
+}

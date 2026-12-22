@@ -1,0 +1,2601 @@
+[
+  {
+    "id": "stock-size",
+    "kind": "size",
+    "slug": "stock",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:140px 1fr}aside{padding:14px;background:#d6eee5}b{display:block;background:#cfe8f2;padding:6px;width:292px;margin-left:8px;font-size:15px;color:#114433;border-radius:4px}</style><body><h2>Inventory</h2><main><aside>Stock<br>Returns</aside><section><b>New deliveries</b><p>West warehouse</p><p>East warehouse</p></section></main></body>",
+    "facts": [
+      [
+        6,
+        "B",
+        {
+          "w": [
+            214,
+            292
+          ]
+        }
+      ]
+    ],
+    "before": "d1255db667f079cdfc31647b79c7755786af2dbc52362da071b04c67e3bf33eb",
+    "after": "36e387c7ee4593499b9b8c9ae5099960f82135726076e1a191e0b6e7a2420f1f"
+  },
+  {
+    "id": "stock-spacing",
+    "kind": "spacing",
+    "slug": "stock",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:140px 1fr}aside{padding:14px;background:#d6eee5}b{display:block;background:#cfe8f2;padding:6px;width:214px;margin-left:34px;font-size:15px;color:#114433;border-radius:4px}</style><body><h2>Inventory</h2><main><aside>Stock<br>Returns</aside><section><b>New deliveries</b><p>West warehouse</p><p>East warehouse</p></section></main></body>",
+    "facts": [
+      [
+        6,
+        "B",
+        {
+          "x": [
+            8,
+            34
+          ]
+        }
+      ]
+    ],
+    "before": "d1255db667f079cdfc31647b79c7755786af2dbc52362da071b04c67e3bf33eb",
+    "after": "84197e3e4cf64d8a3858a5f44953c77dab4942546ed833435384a530464597ba"
+  },
+  {
+    "id": "stock-type",
+    "kind": "type",
+    "slug": "stock",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:140px 1fr}aside{padding:14px;background:#d6eee5}b{display:block;background:#cfe8f2;padding:6px;width:214px;margin-left:8px;font-size:21px;color:#114433;border-radius:4px}</style><body><h2>Inventory</h2><main><aside>Stock<br>Returns</aside><section><b>New deliveries</b><p>West warehouse</p><p>East warehouse</p></section></main></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            160.90625,
+            167.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "MAIN",
+        {
+          "h": [
+            113,
+            120
+          ]
+        }
+      ],
+      [
+        3,
+        "ASIDE",
+        {
+          "h": [
+            113,
+            120
+          ]
+        }
+      ],
+      [
+        5,
+        "SECTION",
+        {
+          "h": [
+            113,
+            120
+          ]
+        }
+      ],
+      [
+        6,
+        "B",
+        {
+          "h": [
+            29,
+            36
+          ]
+        }
+      ],
+      [
+        7,
+        "P",
+        {
+          "y": [
+            45,
+            52
+          ]
+        }
+      ],
+      [
+        8,
+        "P",
+        {
+          "y": [
+            79,
+            86
+          ]
+        }
+      ]
+    ],
+    "before": "d1255db667f079cdfc31647b79c7755786af2dbc52362da071b04c67e3bf33eb",
+    "after": "d6746912765dbab101c7908c3ddc93f8822a7f54bda5e351eb59afeef3cedb56"
+  },
+  {
+    "id": "stock-color",
+    "kind": "color",
+    "slug": "stock",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:140px 1fr}aside{padding:14px;background:#d6eee5}b{display:block;background:#cfe8f2;padding:6px;width:214px;margin-left:8px;font-size:15px;color:#993322;border-radius:4px}</style><body><h2>Inventory</h2><main><aside>Stock<br>Returns</aside><section><b>New deliveries</b><p>West warehouse</p><p>East warehouse</p></section></main></body>",
+    "facts": [
+      [
+        6,
+        "B",
+        {
+          "fg": [
+            "rgb(17, 68, 51)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "d1255db667f079cdfc31647b79c7755786af2dbc52362da071b04c67e3bf33eb",
+    "after": "60db95376dd3668324c9cbf07e57a925edc7cb3612709c452f4c5e0f21c09aa4"
+  },
+  {
+    "id": "stock-paint",
+    "kind": "paint",
+    "slug": "stock",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:140px 1fr}aside{padding:14px;background:#d6eee5}b{display:block;background:#cfe8f2;padding:6px;width:214px;margin-left:8px;font-size:15px;color:#114433;border-radius:18px}</style><body><h2>Inventory</h2><main><aside>Stock<br>Returns</aside><section><b>New deliveries</b><p>West warehouse</p><p>East warehouse</p></section></main></body>",
+    "facts": [],
+    "before": "d1255db667f079cdfc31647b79c7755786af2dbc52362da071b04c67e3bf33eb",
+    "after": "ef5b865166baf62a8883c0783adcc4108f5c2d411e949807984785f49fd16d29"
+  },
+  {
+    "id": "thread-size",
+    "kind": "size",
+    "slug": "thread",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{display:flex;align-items:center}i{padding:20px;border-radius:50%;background:#fbc}b{display:block;background:#cfe8f2;padding:6px;height:85px;padding-left:9px;line-height:25px;background:#ffeebb;border-radius:5px}</style><body><h2>Activity</h2><article><i>LN</i><div><b>Design review</b><p>Switch to compact rows</p></div></article><footer>2 replies</footer></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            171.90625,
+            200.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "ARTICLE",
+        {
+          "h": [
+            106,
+            135
+          ]
+        }
+      ],
+      [
+        3,
+        "I",
+        {
+          "y": [
+            24,
+            38.5
+          ]
+        }
+      ],
+      [
+        4,
+        "DIV",
+        {
+          "h": [
+            106,
+            135
+          ]
+        }
+      ],
+      [
+        5,
+        "B",
+        {
+          "h": [
+            56,
+            85
+          ]
+        }
+      ],
+      [
+        6,
+        "P",
+        {
+          "y": [
+            72,
+            101
+          ]
+        }
+      ],
+      [
+        7,
+        "FOOTER",
+        {
+          "y": [
+            153.90625,
+            182.90625
+          ]
+        }
+      ]
+    ],
+    "before": "7bba4941091c81d88476f287136b781a57cef30934316e8dfb1bf0b7b1818816",
+    "after": "28fdd589a7488d5e1c1bc7ff32f34a004b0fcfeae8ad9d6c050dfa3ec07e3ebd"
+  },
+  {
+    "id": "thread-spacing",
+    "kind": "spacing",
+    "slug": "thread",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{display:flex;align-items:center}i{padding:20px;border-radius:50%;background:#fbc}b{display:block;background:#cfe8f2;padding:6px;height:56px;padding-left:35px;line-height:25px;background:#ffeebb;border-radius:5px}</style><body><h2>Activity</h2><article><i>LN</i><div><b>Design review</b><p>Switch to compact rows</p></div></article><footer>2 replies</footer></body>",
+    "facts": [],
+    "before": "7bba4941091c81d88476f287136b781a57cef30934316e8dfb1bf0b7b1818816",
+    "after": "2471c35e4d244dd4e37e3b8f4ec5df11c4f346109a693aa80bc73b928ae185dd"
+  },
+  {
+    "id": "thread-type",
+    "kind": "type",
+    "slug": "thread",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{display:flex;align-items:center}i{padding:20px;border-radius:50%;background:#fbc}b{display:block;background:#cfe8f2;padding:6px;height:56px;padding-left:9px;line-height:35px;background:#ffeebb;border-radius:5px}</style><body><h2>Activity</h2><article><i>LN</i><div><b>Design review</b><p>Switch to compact rows</p></div></article><footer>2 replies</footer></body>",
+    "facts": [],
+    "before": "7bba4941091c81d88476f287136b781a57cef30934316e8dfb1bf0b7b1818816",
+    "after": "0e4ccf94e257bcba4715352868b400e82647ede74945fceee332bb0c8d8ef81c"
+  },
+  {
+    "id": "thread-color",
+    "kind": "color",
+    "slug": "thread",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{display:flex;align-items:center}i{padding:20px;border-radius:50%;background:#fbc}b{display:block;background:#cfe8f2;padding:6px;height:56px;padding-left:9px;line-height:25px;background:#eebbaa;border-radius:5px}</style><body><h2>Activity</h2><article><i>LN</i><div><b>Design review</b><p>Switch to compact rows</p></div></article><footer>2 replies</footer></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "bg": [
+            "rgb(255, 238, 187)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "7bba4941091c81d88476f287136b781a57cef30934316e8dfb1bf0b7b1818816",
+    "after": "4bcead51df774f9df66f9193eac52ae8f6363ce4a0841a371f1f72ac2b526503"
+  },
+  {
+    "id": "thread-paint",
+    "kind": "paint",
+    "slug": "thread",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{display:flex;align-items:center}i{padding:20px;border-radius:50%;background:#fbc}b{display:block;background:#cfe8f2;padding:6px;height:56px;padding-left:9px;line-height:25px;background:#ffeebb;border-radius:19px}</style><body><h2>Activity</h2><article><i>LN</i><div><b>Design review</b><p>Switch to compact rows</p></div></article><footer>2 replies</footer></body>",
+    "facts": [],
+    "before": "7bba4941091c81d88476f287136b781a57cef30934316e8dfb1bf0b7b1818816",
+    "after": "2ad3baf770789a47f5a6a08cab03f9517d3b3e8b49c3fcffb1ea8362d7275ca7"
+  },
+  {
+    "id": "checkout-size",
+    "kind": "size",
+    "slug": "checkout",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}fieldset{display:grid;grid-template-columns:120px 1fr;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:294px;margin-top:10px;font-size:17px;color:#441122;border-radius:6px}</style><body><form><h2>Delivery</h2><fieldset><legend>Address</legend><label>City</label><b>Portland</b><label>Zip code</label><span>97000</span></fieldset></form></body>",
+    "facts": [
+      [
+        6,
+        "B",
+        {
+          "w": [
+            220,
+            294
+          ]
+        }
+      ]
+    ],
+    "before": "c1bdd3964801483695cfa7c008de4ab68fe913395b3a2cb2745c9f5e83dde056",
+    "after": "dad95cfa73989f23dd574e0eb53f9d2f352c2c8993425325adb32ffd2a9af7e1"
+  },
+  {
+    "id": "checkout-spacing",
+    "kind": "spacing",
+    "slug": "checkout",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}fieldset{display:grid;grid-template-columns:120px 1fr;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:220px;margin-top:36px;font-size:17px;color:#441122;border-radius:6px}</style><body><form><h2>Delivery</h2><fieldset><legend>Address</legend><label>City</label><b>Portland</b><label>Zip code</label><span>97000</span></fieldset></form></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            143.5,
+            169.5
+          ]
+        }
+      ],
+      [
+        1,
+        "FORM",
+        {
+          "h": [
+            143.5,
+            169.5
+          ]
+        }
+      ],
+      [
+        3,
+        "FIELDSET",
+        {
+          "h": [
+            95.59375,
+            121.59375
+          ]
+        }
+      ],
+      [
+        5,
+        "LABEL",
+        {
+          "y": [
+            35.59375,
+            48.59375
+          ]
+        }
+      ],
+      [
+        6,
+        "B",
+        {
+          "y": [
+            33.59375,
+            59.59375
+          ]
+        }
+      ],
+      [
+        7,
+        "LABEL",
+        {
+          "y": [
+            65.59375,
+            91.59375
+          ]
+        }
+      ],
+      [
+        8,
+        "SPAN",
+        {
+          "y": [
+            65.59375,
+            91.59375
+          ]
+        }
+      ]
+    ],
+    "before": "c1bdd3964801483695cfa7c008de4ab68fe913395b3a2cb2745c9f5e83dde056",
+    "after": "455ed697130cb01b172fbffe831472adbbf9901df4d27d007b95d6240a73e583"
+  },
+  {
+    "id": "checkout-type",
+    "kind": "type",
+    "slug": "checkout",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}fieldset{display:grid;grid-template-columns:120px 1fr;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:220px;margin-top:10px;font-size:23px;color:#441122;border-radius:6px}</style><body><form><h2>Delivery</h2><fieldset><legend>Address</legend><label>City</label><b>Portland</b><label>Zip code</label><span>97000</span></fieldset></form></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            143.5,
+            150.5
+          ]
+        }
+      ],
+      [
+        1,
+        "FORM",
+        {
+          "h": [
+            143.5,
+            150.5
+          ]
+        }
+      ],
+      [
+        3,
+        "FIELDSET",
+        {
+          "h": [
+            95.59375,
+            102.59375
+          ]
+        }
+      ],
+      [
+        5,
+        "LABEL",
+        {
+          "y": [
+            35.59375,
+            39.09375
+          ]
+        }
+      ],
+      [
+        6,
+        "B",
+        {
+          "h": [
+            32,
+            39
+          ]
+        }
+      ],
+      [
+        7,
+        "LABEL",
+        {
+          "y": [
+            65.59375,
+            72.59375
+          ]
+        }
+      ],
+      [
+        8,
+        "SPAN",
+        {
+          "y": [
+            65.59375,
+            72.59375
+          ]
+        }
+      ]
+    ],
+    "before": "c1bdd3964801483695cfa7c008de4ab68fe913395b3a2cb2745c9f5e83dde056",
+    "after": "22be3689c2cae05a5bc4607ca2a29104db4ea8776615455f8b1f784265393f6f"
+  },
+  {
+    "id": "checkout-color",
+    "kind": "color",
+    "slug": "checkout",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}fieldset{display:grid;grid-template-columns:120px 1fr;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:220px;margin-top:10px;font-size:17px;color:#993322;border-radius:6px}</style><body><form><h2>Delivery</h2><fieldset><legend>Address</legend><label>City</label><b>Portland</b><label>Zip code</label><span>97000</span></fieldset></form></body>",
+    "facts": [
+      [
+        6,
+        "B",
+        {
+          "fg": [
+            "rgb(68, 17, 34)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "c1bdd3964801483695cfa7c008de4ab68fe913395b3a2cb2745c9f5e83dde056",
+    "after": "06b07606b5bd602d17600e91896c36331dc6b2e1cb32924c21c5eddaf9b3fdae"
+  },
+  {
+    "id": "checkout-paint",
+    "kind": "paint",
+    "slug": "checkout",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}fieldset{display:grid;grid-template-columns:120px 1fr;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:220px;margin-top:10px;font-size:17px;color:#441122;border-radius:20px}</style><body><form><h2>Delivery</h2><fieldset><legend>Address</legend><label>City</label><b>Portland</b><label>Zip code</label><span>97000</span></fieldset></form></body>",
+    "facts": [],
+    "before": "c1bdd3964801483695cfa7c008de4ab68fe913395b3a2cb2745c9f5e83dde056",
+    "after": "654e8a91e3688b61f383e397c0b5991d167517a331968f1160cff5f81991ed02"
+  },
+  {
+    "id": "compare-size",
+    "kind": "size",
+    "slug": "compare",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;gap:16px}article{flex:1;padding:16px;background:white}b{display:block;background:#cfe8f2;padding:6px;height:87px;padding-top:11px;line-height:27px;background:#cceedd;border-radius:7px}</style><body><nav>Plans / Team</nav><main><article>Starter<p>1 seat</p></article><article>Plus<b>12 seats</b><p>Shared inbox</p></article></main></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            178,
+            205
+          ]
+        }
+      ],
+      [
+        2,
+        "MAIN",
+        {
+          "h": [
+            160,
+            187
+          ]
+        }
+      ],
+      [
+        3,
+        "ARTICLE",
+        {
+          "h": [
+            160,
+            187
+          ]
+        }
+      ],
+      [
+        5,
+        "ARTICLE",
+        {
+          "h": [
+            160,
+            187
+          ]
+        }
+      ],
+      [
+        6,
+        "B",
+        {
+          "h": [
+            60,
+            87
+          ]
+        }
+      ],
+      [
+        7,
+        "P",
+        {
+          "y": [
+            110,
+            137
+          ]
+        }
+      ]
+    ],
+    "before": "658773cc00dc1ff2e42e541aaeb5d4467f9e20ca0633d5c628ead73a66299f10",
+    "after": "71f99a25919ccbedd963dd9aa5981075f2b0b93d615e771efb08fd5261115f72"
+  },
+  {
+    "id": "compare-spacing",
+    "kind": "spacing",
+    "slug": "compare",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;gap:16px}article{flex:1;padding:16px;background:white}b{display:block;background:#cfe8f2;padding:6px;height:60px;padding-top:37px;line-height:27px;background:#cceedd;border-radius:7px}</style><body><nav>Plans / Team</nav><main><article>Starter<p>1 seat</p></article><article>Plus<b>12 seats</b><p>Shared inbox</p></article></main></body>",
+    "facts": [],
+    "before": "658773cc00dc1ff2e42e541aaeb5d4467f9e20ca0633d5c628ead73a66299f10",
+    "after": "667977d265926f6cfb5a08f1a83bc15dc400b5c10ab04661e65bd3b666bfd74c"
+  },
+  {
+    "id": "compare-type",
+    "kind": "type",
+    "slug": "compare",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;gap:16px}article{flex:1;padding:16px;background:white}b{display:block;background:#cfe8f2;padding:6px;height:60px;padding-top:11px;line-height:37px;background:#cceedd;border-radius:7px}</style><body><nav>Plans / Team</nav><main><article>Starter<p>1 seat</p></article><article>Plus<b>12 seats</b><p>Shared inbox</p></article></main></body>",
+    "facts": [],
+    "before": "658773cc00dc1ff2e42e541aaeb5d4467f9e20ca0633d5c628ead73a66299f10",
+    "after": "a20722eb168120f6b166cbed75aff23d88c6066c36b32fd75399431f3f737ab0"
+  },
+  {
+    "id": "compare-color",
+    "kind": "color",
+    "slug": "compare",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;gap:16px}article{flex:1;padding:16px;background:white}b{display:block;background:#cfe8f2;padding:6px;height:60px;padding-top:11px;line-height:27px;background:#eebbaa;border-radius:7px}</style><body><nav>Plans / Team</nav><main><article>Starter<p>1 seat</p></article><article>Plus<b>12 seats</b><p>Shared inbox</p></article></main></body>",
+    "facts": [
+      [
+        6,
+        "B",
+        {
+          "bg": [
+            "rgb(204, 238, 221)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "658773cc00dc1ff2e42e541aaeb5d4467f9e20ca0633d5c628ead73a66299f10",
+    "after": "3beb43ea3fca215f33278ab5c851a4bb9d7490901ec8cdf78113dcc55fa34883"
+  },
+  {
+    "id": "compare-paint",
+    "kind": "paint",
+    "slug": "compare",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;gap:16px}article{flex:1;padding:16px;background:white}b{display:block;background:#cfe8f2;padding:6px;height:60px;padding-top:11px;line-height:27px;background:#cceedd;border-radius:21px}</style><body><nav>Plans / Team</nav><main><article>Starter<p>1 seat</p></article><article>Plus<b>12 seats</b><p>Shared inbox</p></article></main></body>",
+    "facts": [],
+    "before": "658773cc00dc1ff2e42e541aaeb5d4467f9e20ca0633d5c628ead73a66299f10",
+    "after": "102b1e27a1ffe0e2ea5f7e1faa76c3c1cb1e35d5feecf94ac9b5c7e31e54ae97"
+  },
+  {
+    "id": "terminal-size",
+    "kind": "size",
+    "slug": "terminal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}pre{background:#122330;color:#eee;padding:22px}aside{display:grid;justify-items:start}b{display:block;background:#cfe8f2;padding:6px;width:296px;margin-left:12px;font-size:19px;color:#331155;border-radius:8px}</style><body><header>Build 32</header><pre>install ... ok\ncompile ... ok</pre><aside><b>Deploy pending</b></aside></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "w": [
+            226,
+            296
+          ]
+        }
+      ]
+    ],
+    "before": "172fc58bbb0d426bae582a359eaa1a41650fd4b25865db48cd0901a89b331904",
+    "after": "05ed808119a55d84bbbaaf8e30e575c2f517287354bebfdd95e57a7e829a4713"
+  },
+  {
+    "id": "terminal-spacing",
+    "kind": "spacing",
+    "slug": "terminal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}pre{background:#122330;color:#eee;padding:22px}aside{display:grid;justify-items:start}b{display:block;background:#cfe8f2;padding:6px;width:226px;margin-left:38px;font-size:19px;color:#331155;border-radius:8px}</style><body><header>Build 32</header><pre>install ... ok\ncompile ... ok</pre><aside><b>Deploy pending</b></aside></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "x": [
+            12,
+            38
+          ]
+        }
+      ]
+    ],
+    "before": "172fc58bbb0d426bae582a359eaa1a41650fd4b25865db48cd0901a89b331904",
+    "after": "424357daf6f1f209a3ba5abfd835327f47b5f1268df6afc2133775939a9983d2"
+  },
+  {
+    "id": "terminal-type",
+    "kind": "type",
+    "slug": "terminal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}pre{background:#122330;color:#eee;padding:22px}aside{display:grid;justify-items:start}b{display:block;background:#cfe8f2;padding:6px;width:226px;margin-left:12px;font-size:22px;color:#331155;border-radius:8px}</style><body><header>Build 32</header><pre>install ... ok\ncompile ... ok</pre><aside><b>Deploy pending</b></aside></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            164,
+            168
+          ]
+        }
+      ],
+      [
+        3,
+        "ASIDE",
+        {
+          "h": [
+            34,
+            38
+          ]
+        }
+      ],
+      [
+        4,
+        "B",
+        {
+          "h": [
+            34,
+            38
+          ]
+        }
+      ]
+    ],
+    "before": "172fc58bbb0d426bae582a359eaa1a41650fd4b25865db48cd0901a89b331904",
+    "after": "aa193d02856134e1fee3cf1408fa061258160c226ee63a0cc9772eea89f9fe7d"
+  },
+  {
+    "id": "terminal-color",
+    "kind": "color",
+    "slug": "terminal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}pre{background:#122330;color:#eee;padding:22px}aside{display:grid;justify-items:start}b{display:block;background:#cfe8f2;padding:6px;width:226px;margin-left:12px;font-size:19px;color:#993322;border-radius:8px}</style><body><header>Build 32</header><pre>install ... ok\ncompile ... ok</pre><aside><b>Deploy pending</b></aside></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "fg": [
+            "rgb(51, 17, 85)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "172fc58bbb0d426bae582a359eaa1a41650fd4b25865db48cd0901a89b331904",
+    "after": "623e0b3b88f37ecff0b0135e8ba72466f696c4d28668ff3a11919559895bd2ad"
+  },
+  {
+    "id": "terminal-paint",
+    "kind": "paint",
+    "slug": "terminal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}pre{background:#122330;color:#eee;padding:22px}aside{display:grid;justify-items:start}b{display:block;background:#cfe8f2;padding:6px;width:226px;margin-left:12px;font-size:19px;color:#331155;border-radius:22px}</style><body><header>Build 32</header><pre>install ... ok\ncompile ... ok</pre><aside><b>Deploy pending</b></aside></body>",
+    "facts": [],
+    "before": "172fc58bbb0d426bae582a359eaa1a41650fd4b25865db48cd0901a89b331904",
+    "after": "7b365587337956bb332516f5d5ebd71034d96178b29a96401735d6377d1cf6a5"
+  },
+  {
+    "id": "map-size",
+    "kind": "size",
+    "slug": "map",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}div{height:350px;background:#cee;position:relative}b{position:absolute;left:12%;top:24%}span{position:absolute;bottom:50px;right:50px}b{display:block;background:#cfe8f2;padding:6px;height:89px;padding-left:13px;line-height:24px;background:#ccddee;border-radius:9px}</style><body><h2>Locations</h2><div><b>Depot 09</b><span>Station</span></div></body>",
+    "facts": [
+      [
+        3,
+        "B",
+        {
+          "h": [
+            64,
+            89
+          ]
+        }
+      ]
+    ],
+    "before": "34b172bf26fabd761d8ed0755a0d2d8563957e7921a6971b586690a95a9854ba",
+    "after": "abf1f3cdcc55a79b21059cbe61ded63b11788f2656d85406a777985ff50e31e6"
+  },
+  {
+    "id": "map-spacing",
+    "kind": "spacing",
+    "slug": "map",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}div{height:350px;background:#cee;position:relative}b{position:absolute;left:12%;top:24%}span{position:absolute;bottom:50px;right:50px}b{display:block;background:#cfe8f2;padding:6px;height:64px;padding-left:39px;line-height:24px;background:#ccddee;border-radius:9px}</style><body><h2>Locations</h2><div><b>Depot 09</b><span>Station</span></div></body>",
+    "facts": [
+      [
+        3,
+        "B",
+        {
+          "w": [
+            86.578125,
+            112.578125
+          ]
+        }
+      ]
+    ],
+    "before": "34b172bf26fabd761d8ed0755a0d2d8563957e7921a6971b586690a95a9854ba",
+    "after": "7a11b91eb399109db71c0677e16932d4dabc7abe776a6de1114eb93495261205"
+  },
+  {
+    "id": "map-type",
+    "kind": "type",
+    "slug": "map",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}div{height:350px;background:#cee;position:relative}b{position:absolute;left:12%;top:24%}span{position:absolute;bottom:50px;right:50px}b{display:block;background:#cfe8f2;padding:6px;height:64px;padding-left:13px;line-height:35px;background:#ccddee;border-radius:9px}</style><body><h2>Locations</h2><div><b>Depot 09</b><span>Station</span></div></body>",
+    "facts": [],
+    "before": "34b172bf26fabd761d8ed0755a0d2d8563957e7921a6971b586690a95a9854ba",
+    "after": "39f9583d89f544dc2ab3058d0196e7319e0e2953e31d38f896a977d7b6c2f04a"
+  },
+  {
+    "id": "map-color",
+    "kind": "color",
+    "slug": "map",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}div{height:350px;background:#cee;position:relative}b{position:absolute;left:12%;top:24%}span{position:absolute;bottom:50px;right:50px}b{display:block;background:#cfe8f2;padding:6px;height:64px;padding-left:13px;line-height:24px;background:#eebbaa;border-radius:9px}</style><body><h2>Locations</h2><div><b>Depot 09</b><span>Station</span></div></body>",
+    "facts": [
+      [
+        3,
+        "B",
+        {
+          "bg": [
+            "rgb(204, 221, 238)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "34b172bf26fabd761d8ed0755a0d2d8563957e7921a6971b586690a95a9854ba",
+    "after": "b523d04aab828db1a93e5984d272555d0cb11fb9531c7d2b912d90f58880ff26"
+  },
+  {
+    "id": "map-paint",
+    "kind": "paint",
+    "slug": "map",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}div{height:350px;background:#cee;position:relative}b{position:absolute;left:12%;top:24%}span{position:absolute;bottom:50px;right:50px}b{display:block;background:#cfe8f2;padding:6px;height:64px;padding-left:13px;line-height:24px;background:#ccddee;border-radius:23px}</style><body><h2>Locations</h2><div><b>Depot 09</b><span>Station</span></div></body>",
+    "facts": [],
+    "before": "34b172bf26fabd761d8ed0755a0d2d8563957e7921a6971b586690a95a9854ba",
+    "after": "0348ca4d21ec6c822a50671c57be832cfef499d057bb90ce2d82ddffa2fe9f03"
+  },
+  {
+    "id": "event-size",
+    "kind": "size",
+    "slug": "event",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}body{display:grid;grid-template-columns:100px 1fr}time{border-right:3px solid teal}main{padding-left:28px}b{display:block;background:#cfe8f2;padding:6px;width:298px;margin-top:14px;font-size:15px;color:#114433;border-radius:4px}</style><body><time>06:30</time><main><h2>Standup</h2><b>Room 04</b><small>45 minutes</small></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "w": [
+            232,
+            298
+          ]
+        }
+      ]
+    ],
+    "before": "954fe18126a87ee407b4ed9abaa8b8a53947a2be27d82e2a6b1eef9e2f5a00b0",
+    "after": "5412c5f2adcbd878578c7d2a27a1da3a9817e76c6d1d7ab4c5c6e08aef29d3fe"
+  },
+  {
+    "id": "event-spacing",
+    "kind": "spacing",
+    "slug": "event",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}body{display:grid;grid-template-columns:100px 1fr}time{border-right:3px solid teal}main{padding-left:28px}b{display:block;background:#cfe8f2;padding:6px;width:232px;margin-top:40px;font-size:15px;color:#114433;border-radius:4px}</style><body><time>06:30</time><main><h2>Standup</h2><b>Room 04</b><small>45 minutes</small></main></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            114.8125,
+            134.90625
+          ]
+        }
+      ],
+      [
+        1,
+        "TIME",
+        {
+          "h": [
+            114.8125,
+            134.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "MAIN",
+        {
+          "h": [
+            114.8125,
+            134.90625
+          ]
+        }
+      ],
+      [
+        4,
+        "B",
+        {
+          "y": [
+            67.8125,
+            87.90625
+          ]
+        }
+      ],
+      [
+        5,
+        "SMALL",
+        {
+          "y": [
+            98.8125,
+            118.90625
+          ]
+        }
+      ]
+    ],
+    "before": "954fe18126a87ee407b4ed9abaa8b8a53947a2be27d82e2a6b1eef9e2f5a00b0",
+    "after": "b701cdc04dc4e7e35f107fd9d6038ff97be325a84041b235de620e47f418e7a3"
+  },
+  {
+    "id": "event-type",
+    "kind": "type",
+    "slug": "event",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}body{display:grid;grid-template-columns:100px 1fr}time{border-right:3px solid teal}main{padding-left:28px}b{display:block;background:#cfe8f2;padding:6px;width:232px;margin-top:14px;font-size:21px;color:#114433;border-radius:4px}</style><body><time>06:30</time><main><h2>Standup</h2><b>Room 04</b><small>45 minutes</small></main></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            114.8125,
+            121.8125
+          ]
+        }
+      ],
+      [
+        1,
+        "TIME",
+        {
+          "h": [
+            114.8125,
+            121.8125
+          ]
+        }
+      ],
+      [
+        2,
+        "MAIN",
+        {
+          "h": [
+            114.8125,
+            121.8125
+          ]
+        }
+      ],
+      [
+        4,
+        "B",
+        {
+          "h": [
+            29,
+            36
+          ]
+        }
+      ],
+      [
+        5,
+        "SMALL",
+        {
+          "y": [
+            98.8125,
+            105.8125
+          ]
+        }
+      ]
+    ],
+    "before": "954fe18126a87ee407b4ed9abaa8b8a53947a2be27d82e2a6b1eef9e2f5a00b0",
+    "after": "1ae1256196abeb77910b0649d597f9d0f909621d7fd139810e645f1e3fdf33f3"
+  },
+  {
+    "id": "event-color",
+    "kind": "color",
+    "slug": "event",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}body{display:grid;grid-template-columns:100px 1fr}time{border-right:3px solid teal}main{padding-left:28px}b{display:block;background:#cfe8f2;padding:6px;width:232px;margin-top:14px;font-size:15px;color:#993322;border-radius:4px}</style><body><time>06:30</time><main><h2>Standup</h2><b>Room 04</b><small>45 minutes</small></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "fg": [
+            "rgb(17, 68, 51)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "954fe18126a87ee407b4ed9abaa8b8a53947a2be27d82e2a6b1eef9e2f5a00b0",
+    "after": "c59abbdba6b60660bda131ef2720629c82056e2730a48399736e161ef751df8b"
+  },
+  {
+    "id": "event-paint",
+    "kind": "paint",
+    "slug": "event",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}body{display:grid;grid-template-columns:100px 1fr}time{border-right:3px solid teal}main{padding-left:28px}b{display:block;background:#cfe8f2;padding:6px;width:232px;margin-top:14px;font-size:15px;color:#114433;border-radius:24px}</style><body><time>06:30</time><main><h2>Standup</h2><b>Room 04</b><small>45 minutes</small></main></body>",
+    "facts": [],
+    "before": "954fe18126a87ee407b4ed9abaa8b8a53947a2be27d82e2a6b1eef9e2f5a00b0",
+    "after": "c2c11093d7e8719fa2c5273a622131ec7d64f824eb71648726f00e5e6fd8fd28"
+  },
+  {
+    "id": "account-size",
+    "kind": "size",
+    "slug": "account",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}details{margin:20px auto;max-width:420px;background:white;padding:16px}b{display:block;background:#cfe8f2;padding:6px;height:91px;padding-top:15px;line-height:26px;background:#ffeebb;border-radius:5px}</style><body><header>My profile</header><details open><summary>Devices</summary><b>New device</b><p>Last login today</p></details></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            206,
+            229
+          ]
+        }
+      ],
+      [
+        2,
+        "DETAILS",
+        {
+          "h": [
+            168,
+            191
+          ]
+        }
+      ],
+      [
+        4,
+        "B",
+        {
+          "h": [
+            68,
+            91
+          ]
+        }
+      ],
+      [
+        5,
+        "P",
+        {
+          "y": [
+            118,
+            141
+          ]
+        }
+      ]
+    ],
+    "before": "9dbce0f56fb0dccdb9b681e85a9c3961dd1806337364837c4088411dd873a78d",
+    "after": "3c9c57ecc4086fc7456f448ef62cb05bf059d8a6ab4dcfdfc80637d54d29a1ca"
+  },
+  {
+    "id": "account-spacing",
+    "kind": "spacing",
+    "slug": "account",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}details{margin:20px auto;max-width:420px;background:white;padding:16px}b{display:block;background:#cfe8f2;padding:6px;height:68px;padding-top:34px;line-height:26px;background:#ffeebb;border-radius:5px}</style><body><header>My profile</header><details open><summary>Devices</summary><b>New device</b><p>Last login today</p></details></body>",
+    "facts": [],
+    "before": "9dbce0f56fb0dccdb9b681e85a9c3961dd1806337364837c4088411dd873a78d",
+    "after": "271c5fa3e7de59ef68c7f030273c8371b1b3a81adc7bc6bc9351e25ca9ed7937"
+  },
+  {
+    "id": "account-type",
+    "kind": "type",
+    "slug": "account",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}details{margin:20px auto;max-width:420px;background:white;padding:16px}b{display:block;background:#cfe8f2;padding:6px;height:68px;padding-top:15px;line-height:37px;background:#ffeebb;border-radius:5px}</style><body><header>My profile</header><details open><summary>Devices</summary><b>New device</b><p>Last login today</p></details></body>",
+    "facts": [],
+    "before": "9dbce0f56fb0dccdb9b681e85a9c3961dd1806337364837c4088411dd873a78d",
+    "after": "37a4b0e4ba634a38cca7360ca7cdb937bfb9a2aee227be11ba20968686791e81"
+  },
+  {
+    "id": "account-color",
+    "kind": "color",
+    "slug": "account",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}details{margin:20px auto;max-width:420px;background:white;padding:16px}b{display:block;background:#cfe8f2;padding:6px;height:68px;padding-top:15px;line-height:26px;background:#eebbaa;border-radius:5px}</style><body><header>My profile</header><details open><summary>Devices</summary><b>New device</b><p>Last login today</p></details></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "bg": [
+            "rgb(255, 238, 187)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "9dbce0f56fb0dccdb9b681e85a9c3961dd1806337364837c4088411dd873a78d",
+    "after": "cc7f923dd665e6b6c9e8609e2b238f311db2bb9a4e6edd267151b973161e9ebb"
+  },
+  {
+    "id": "account-paint",
+    "kind": "paint",
+    "slug": "account",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}details{margin:20px auto;max-width:420px;background:white;padding:16px}b{display:block;background:#cfe8f2;padding:6px;height:68px;padding-top:15px;line-height:26px;background:#ffeebb;border-radius:25px}</style><body><header>My profile</header><details open><summary>Devices</summary><b>New device</b><p>Last login today</p></details></body>",
+    "facts": [],
+    "before": "9dbce0f56fb0dccdb9b681e85a9c3961dd1806337364837c4088411dd873a78d",
+    "after": "3fbac476ed3f42dd218662e5010d1e0a147a44078267bbe0437ed48e8c2cf476"
+  },
+  {
+    "id": "board-size",
+    "kind": "size",
+    "slug": "board",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}div{padding:8px;background:#dee}b{display:block;background:#cfe8f2;padding:6px;width:300px;margin-left:16px;font-size:17px;color:#441122;border-radius:6px}</style><body><h2>Sprint 8</h2><main><div>Queue<b>Fix export</b></div><div>Active<p>Audit</p></div><div>Done</div></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "w": [
+            238,
+            300
+          ]
+        }
+      ]
+    ],
+    "before": "ef8b9875d535dae2081f017511217c84e617755ee67b5ffa4ba6832074885ad3",
+    "after": "b5e62a7e5a3da8cb53e19c22154c54089bfb3fba7aabade29d376dad020e55fa"
+  },
+  {
+    "id": "board-spacing",
+    "kind": "spacing",
+    "slug": "board",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}div{padding:8px;background:#dee}b{display:block;background:#cfe8f2;padding:6px;width:238px;margin-left:35px;font-size:17px;color:#441122;border-radius:6px}</style><body><h2>Sprint 8</h2><main><div>Queue<b>Fix export</b></div><div>Active<p>Audit</p></div><div>Done</div></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "x": [
+            24,
+            43
+          ]
+        }
+      ]
+    ],
+    "before": "ef8b9875d535dae2081f017511217c84e617755ee67b5ffa4ba6832074885ad3",
+    "after": "c8819abb8e3bcae404eaa8af12624b079fe477e342f099f8b1d963ca2f7936c9"
+  },
+  {
+    "id": "board-type",
+    "kind": "type",
+    "slug": "board",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}div{padding:8px;background:#dee}b{display:block;background:#cfe8f2;padding:6px;width:238px;margin-left:16px;font-size:23px;color:#441122;border-radius:6px}</style><body><h2>Sprint 8</h2><main><div>Queue<b>Fix export</b></div><div>Active<p>Audit</p></div><div>Done</div></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "h": [
+            32,
+            39
+          ]
+        }
+      ]
+    ],
+    "before": "ef8b9875d535dae2081f017511217c84e617755ee67b5ffa4ba6832074885ad3",
+    "after": "b67bd211e22b1f45bc2628c11edfec4c989c0cf69a7501cf8e64467ea16cccc7"
+  },
+  {
+    "id": "board-color",
+    "kind": "color",
+    "slug": "board",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}div{padding:8px;background:#dee}b{display:block;background:#cfe8f2;padding:6px;width:238px;margin-left:16px;font-size:17px;color:#993322;border-radius:6px}</style><body><h2>Sprint 8</h2><main><div>Queue<b>Fix export</b></div><div>Active<p>Audit</p></div><div>Done</div></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "fg": [
+            "rgb(68, 17, 34)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "ef8b9875d535dae2081f017511217c84e617755ee67b5ffa4ba6832074885ad3",
+    "after": "3940e3c6d8d6e64fd65a4ce4590fc9da323deea50d3ba1f9b5ebec11924b1cbe"
+  },
+  {
+    "id": "board-paint",
+    "kind": "paint",
+    "slug": "board",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}div{padding:8px;background:#dee}b{display:block;background:#cfe8f2;padding:6px;width:238px;margin-left:16px;font-size:17px;color:#441122;border-radius:18px}</style><body><h2>Sprint 8</h2><main><div>Queue<b>Fix export</b></div><div>Active<p>Audit</p></div><div>Done</div></main></body>",
+    "facts": [],
+    "before": "ef8b9875d535dae2081f017511217c84e617755ee67b5ffa4ba6832074885ad3",
+    "after": "16e4fd5121347f2ac85311f7963c6d05c0524571c9aa8d47e87a922fec241fd6"
+  },
+  {
+    "id": "audio-size",
+    "kind": "size",
+    "slug": "audio",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}ol{line-height:2}li{border-bottom:1px solid silver}b{display:block;background:#cfe8f2;padding:6px;height:93px;padding-left:17px;line-height:28px;background:#cceedd;border-radius:7px}</style><body><article><h2>Album</h2><ol><li>Opening</li><li><b>Second track</b></li><li>Encore</li></ol></article></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            186.90625,
+            207.90625
+          ]
+        }
+      ],
+      [
+        1,
+        "ARTICLE",
+        {
+          "h": [
+            186.90625,
+            207.90625
+          ]
+        }
+      ],
+      [
+        3,
+        "OL",
+        {
+          "h": [
+            139,
+            160
+          ]
+        }
+      ],
+      [
+        5,
+        "LI",
+        {
+          "h": [
+            73,
+            94
+          ]
+        }
+      ],
+      [
+        6,
+        "B",
+        {
+          "h": [
+            72,
+            93
+          ]
+        }
+      ],
+      [
+        7,
+        "LI",
+        {
+          "y": [
+            106,
+            127
+          ]
+        }
+      ]
+    ],
+    "before": "841a78a13a8811f2f4bdd58723f3b92df8fe3bdf4177ac36fa473fc2aff9f750",
+    "after": "36765005d832c19cc3219e8eb7a3b4bfe1df4d0abfc3258e0aebd93f608efb1f"
+  },
+  {
+    "id": "audio-spacing",
+    "kind": "spacing",
+    "slug": "audio",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}ol{line-height:2}li{border-bottom:1px solid silver}b{display:block;background:#cfe8f2;padding:6px;height:72px;padding-left:36px;line-height:28px;background:#cceedd;border-radius:7px}</style><body><article><h2>Album</h2><ol><li>Opening</li><li><b>Second track</b></li><li>Encore</li></ol></article></body>",
+    "facts": [],
+    "before": "841a78a13a8811f2f4bdd58723f3b92df8fe3bdf4177ac36fa473fc2aff9f750",
+    "after": "87eefd0104f5fd8ab5c0157af95b848db06da1e1a76ed5688c46ace2e811c978"
+  },
+  {
+    "id": "audio-type",
+    "kind": "type",
+    "slug": "audio",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}ol{line-height:2}li{border-bottom:1px solid silver}b{display:block;background:#cfe8f2;padding:6px;height:72px;padding-left:17px;line-height:35px;background:#cceedd;border-radius:7px}</style><body><article><h2>Album</h2><ol><li>Opening</li><li><b>Second track</b></li><li>Encore</li></ol></article></body>",
+    "facts": [],
+    "before": "841a78a13a8811f2f4bdd58723f3b92df8fe3bdf4177ac36fa473fc2aff9f750",
+    "after": "eb262199de306d852f560773ca055546ae62fea761cc4b40c7dd6d35841af5f6"
+  },
+  {
+    "id": "audio-color",
+    "kind": "color",
+    "slug": "audio",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}ol{line-height:2}li{border-bottom:1px solid silver}b{display:block;background:#cfe8f2;padding:6px;height:72px;padding-left:17px;line-height:28px;background:#eebbaa;border-radius:7px}</style><body><article><h2>Album</h2><ol><li>Opening</li><li><b>Second track</b></li><li>Encore</li></ol></article></body>",
+    "facts": [
+      [
+        6,
+        "B",
+        {
+          "bg": [
+            "rgb(204, 238, 221)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "841a78a13a8811f2f4bdd58723f3b92df8fe3bdf4177ac36fa473fc2aff9f750",
+    "after": "7ed7a18b360bcc7ae8b5374eb964c28b62805430995afd311e4b4edc376fc4da"
+  },
+  {
+    "id": "audio-paint",
+    "kind": "paint",
+    "slug": "audio",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}ol{line-height:2}li{border-bottom:1px solid silver}b{display:block;background:#cfe8f2;padding:6px;height:72px;padding-left:17px;line-height:28px;background:#cceedd;border-radius:19px}</style><body><article><h2>Album</h2><ol><li>Opening</li><li><b>Second track</b></li><li>Encore</li></ol></article></body>",
+    "facts": [],
+    "before": "841a78a13a8811f2f4bdd58723f3b92df8fe3bdf4177ac36fa473fc2aff9f750",
+    "after": "e0b95a1ea17360cecee2557886c2b6c589600429caf87b20294d1ec880c74f54"
+  },
+  {
+    "id": "settings-size",
+    "kind": "size",
+    "slug": "settings",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}dl{display:grid;grid-template-columns:1fr 2fr;align-items:center}dd{margin:0}b{display:block;background:#cfe8f2;padding:6px;width:302px;margin-top:18px;font-size:19px;color:#331155;border-radius:8px}</style><body><h2>Settings</h2><dl><dt>Language</dt><dd>English</dd><dt>Time zone</dt><dd><b>UTC +7</b></dd></dl></body>",
+    "facts": [
+      [
+        7,
+        "B",
+        {
+          "w": [
+            244,
+            302
+          ]
+        }
+      ]
+    ],
+    "before": "11f96ea099f5d44d0cd9e54300d78107898adbb25e35a3ad8cf147ab69961ccf",
+    "after": "9ba6b52735ad6cd91d9eab633f23ac408ee63bfab301d8b46fc656ad91e5dd61"
+  },
+  {
+    "id": "settings-spacing",
+    "kind": "spacing",
+    "slug": "settings",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}dl{display:grid;grid-template-columns:1fr 2fr;align-items:center}dd{margin:0}b{display:block;background:#cfe8f2;padding:6px;width:244px;margin-top:37px;font-size:19px;color:#331155;border-radius:8px}</style><body><h2>Settings</h2><dl><dt>Language</dt><dd>English</dd><dt>Time zone</dt><dd><b>UTC +7</b></dd></dl></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            117.90625,
+            136.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "DL",
+        {
+          "h": [
+            70,
+            89
+          ]
+        }
+      ],
+      [
+        5,
+        "DT",
+        {
+          "y": [
+            35,
+            44.5
+          ]
+        }
+      ],
+      [
+        6,
+        "DD",
+        {
+          "h": [
+            52,
+            71
+          ]
+        }
+      ],
+      [
+        7,
+        "B",
+        {
+          "y": [
+            18,
+            37
+          ]
+        }
+      ]
+    ],
+    "before": "11f96ea099f5d44d0cd9e54300d78107898adbb25e35a3ad8cf147ab69961ccf",
+    "after": "dc08b1d11847d83a3aa3416180fdf4d2e3682bc858085dcd09ce94c6f9867c82"
+  },
+  {
+    "id": "settings-type",
+    "kind": "type",
+    "slug": "settings",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}dl{display:grid;grid-template-columns:1fr 2fr;align-items:center}dd{margin:0}b{display:block;background:#cfe8f2;padding:6px;width:244px;margin-top:18px;font-size:22px;color:#331155;border-radius:8px}</style><body><h2>Settings</h2><dl><dt>Language</dt><dd>English</dd><dt>Time zone</dt><dd><b>UTC +7</b></dd></dl></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            117.90625,
+            121.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "DL",
+        {
+          "h": [
+            70,
+            74
+          ]
+        }
+      ],
+      [
+        5,
+        "DT",
+        {
+          "y": [
+            35,
+            37
+          ]
+        }
+      ],
+      [
+        6,
+        "DD",
+        {
+          "h": [
+            52,
+            56
+          ]
+        }
+      ],
+      [
+        7,
+        "B",
+        {
+          "h": [
+            34,
+            38
+          ]
+        }
+      ]
+    ],
+    "before": "11f96ea099f5d44d0cd9e54300d78107898adbb25e35a3ad8cf147ab69961ccf",
+    "after": "9d53d9b49fb30e0aa8fd196b5ae39383594ee2a82a3c8c42417295bd8cf5f2e4"
+  },
+  {
+    "id": "settings-color",
+    "kind": "color",
+    "slug": "settings",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}dl{display:grid;grid-template-columns:1fr 2fr;align-items:center}dd{margin:0}b{display:block;background:#cfe8f2;padding:6px;width:244px;margin-top:18px;font-size:19px;color:#993322;border-radius:8px}</style><body><h2>Settings</h2><dl><dt>Language</dt><dd>English</dd><dt>Time zone</dt><dd><b>UTC +7</b></dd></dl></body>",
+    "facts": [
+      [
+        7,
+        "B",
+        {
+          "fg": [
+            "rgb(51, 17, 85)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "11f96ea099f5d44d0cd9e54300d78107898adbb25e35a3ad8cf147ab69961ccf",
+    "after": "9394d2eb6d90698406856e5bfd69eedd3278bc301eb92987cf3eac4d0b6fcb1d"
+  },
+  {
+    "id": "settings-paint",
+    "kind": "paint",
+    "slug": "settings",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}dl{display:grid;grid-template-columns:1fr 2fr;align-items:center}dd{margin:0}b{display:block;background:#cfe8f2;padding:6px;width:244px;margin-top:18px;font-size:19px;color:#331155;border-radius:20px}</style><body><h2>Settings</h2><dl><dt>Language</dt><dd>English</dd><dt>Time zone</dt><dd><b>UTC +7</b></dd></dl></body>",
+    "facts": [],
+    "before": "11f96ea099f5d44d0cd9e54300d78107898adbb25e35a3ad8cf147ab69961ccf",
+    "after": "6b6ac92b137fe024e8ca1d3d3ebd388c693f12d53703fc0e9f2c2d7414030e9e"
+  },
+  {
+    "id": "modal-size",
+    "kind": "size",
+    "slug": "modal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;place-items:center;height:400px;background:#ccd}section{padding:20px;background:white}footer{display:flex;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:95px;padding-top:19px;line-height:25px;background:#ccddee;border-radius:9px}</style><body><main><section><h2>Archive project?</h2><footer><span>Cancel</span><b>Archive</b></footer></section></main></body>",
+    "facts": [
+      [
+        2,
+        "SECTION",
+        {
+          "y": [
+            108.09375,
+            98.59375
+          ],
+          "h": [
+            183.8125,
+            202.8125
+          ]
+        }
+      ],
+      [
+        4,
+        "FOOTER",
+        {
+          "h": [
+            76,
+            95
+          ]
+        }
+      ],
+      [
+        5,
+        "SPAN",
+        {
+          "y": [
+            29,
+            38.5
+          ]
+        }
+      ],
+      [
+        6,
+        "B",
+        {
+          "h": [
+            76,
+            95
+          ]
+        }
+      ]
+    ],
+    "before": "6f6a6dd319a92d071ddf58311168bc8e776709ffb9ae7c16f3d0b3a1c2442b6d",
+    "after": "10ef0b73949f2ac6791c8d535cdc6d3ec75c0f75a6e76b754f7763f71712506f"
+  },
+  {
+    "id": "modal-spacing",
+    "kind": "spacing",
+    "slug": "modal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;place-items:center;height:400px;background:#ccd}section{padding:20px;background:white}footer{display:flex;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:76px;padding-top:38px;line-height:25px;background:#ccddee;border-radius:9px}</style><body><main><section><h2>Archive project?</h2><footer><span>Cancel</span><b>Archive</b></footer></section></main></body>",
+    "facts": [],
+    "before": "6f6a6dd319a92d071ddf58311168bc8e776709ffb9ae7c16f3d0b3a1c2442b6d",
+    "after": "b0ddccf30f07290b90ed12688df110a303be9b081dd7cad504cb6e09142a7826"
+  },
+  {
+    "id": "modal-type",
+    "kind": "type",
+    "slug": "modal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;place-items:center;height:400px;background:#ccd}section{padding:20px;background:white}footer{display:flex;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:76px;padding-top:19px;line-height:37px;background:#ccddee;border-radius:9px}</style><body><main><section><h2>Archive project?</h2><footer><span>Cancel</span><b>Archive</b></footer></section></main></body>",
+    "facts": [],
+    "before": "6f6a6dd319a92d071ddf58311168bc8e776709ffb9ae7c16f3d0b3a1c2442b6d",
+    "after": "16fb924f92ccb12ffe12935602e6dea9558e0a4ae0072e43e95ebea1c929a441"
+  },
+  {
+    "id": "modal-color",
+    "kind": "color",
+    "slug": "modal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;place-items:center;height:400px;background:#ccd}section{padding:20px;background:white}footer{display:flex;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:76px;padding-top:19px;line-height:25px;background:#eebbaa;border-radius:9px}</style><body><main><section><h2>Archive project?</h2><footer><span>Cancel</span><b>Archive</b></footer></section></main></body>",
+    "facts": [
+      [
+        6,
+        "B",
+        {
+          "bg": [
+            "rgb(204, 221, 238)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "6f6a6dd319a92d071ddf58311168bc8e776709ffb9ae7c16f3d0b3a1c2442b6d",
+    "after": "ae796008d6da17708cae29a47d251d59556fdb39eb69996581ec901fdcbd5a51"
+  },
+  {
+    "id": "modal-paint",
+    "kind": "paint",
+    "slug": "modal",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:grid;place-items:center;height:400px;background:#ccd}section{padding:20px;background:white}footer{display:flex;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:76px;padding-top:19px;line-height:25px;background:#ccddee;border-radius:21px}</style><body><main><section><h2>Archive project?</h2><footer><span>Cancel</span><b>Archive</b></footer></section></main></body>",
+    "facts": [],
+    "before": "6f6a6dd319a92d071ddf58311168bc8e776709ffb9ae7c16f3d0b3a1c2442b6d",
+    "after": "b0e81d1cb2deb352165dde3d6263c7ff49a74af1488c4d07f1518e48bcc1ad97"
+  },
+  {
+    "id": "article-size",
+    "kind": "size",
+    "slug": "article",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{max-width:540px;margin:auto}blockquote{border-left:5px solid orange;padding-left:14px}b{display:block;background:#cfe8f2;padding:6px;width:304px;margin-left:20px;font-size:15px;color:#114433;border-radius:4px}</style><body><h2>Design notes</h2><article><p>A short introduction to grid systems.</p><blockquote><b>Keep the rhythm</b></blockquote><p>Chapter two</p></article></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "w": [
+            250,
+            304
+          ]
+        }
+      ]
+    ],
+    "before": "c4792a68babeb113d6ac62f1e98ea59c79ab574089ec96161bc4ea16b56e4133",
+    "after": "a76faa7f4e6274948aaf41d314ab65334b5e0fac1e94c10145d636a728603947"
+  },
+  {
+    "id": "article-spacing",
+    "kind": "spacing",
+    "slug": "article",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{max-width:540px;margin:auto}blockquote{border-left:5px solid orange;padding-left:14px}b{display:block;background:#cfe8f2;padding:6px;width:250px;margin-left:39px;font-size:15px;color:#114433;border-radius:4px}</style><body><h2>Design notes</h2><article><p>A short introduction to grid systems.</p><blockquote><b>Keep the rhythm</b></blockquote><p>Chapter two</p></article></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "x": [
+            39,
+            58
+          ]
+        }
+      ]
+    ],
+    "before": "c4792a68babeb113d6ac62f1e98ea59c79ab574089ec96161bc4ea16b56e4133",
+    "after": "96d598c52cfe9186f189dd1f1c461d3c2613b51e7b90c8bc00b5d7401d9462dc"
+  },
+  {
+    "id": "article-type",
+    "kind": "type",
+    "slug": "article",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{max-width:540px;margin:auto}blockquote{border-left:5px solid orange;padding-left:14px}b{display:block;background:#cfe8f2;padding:6px;width:250px;margin-left:20px;font-size:21px;color:#114433;border-radius:4px}</style><body><h2>Design notes</h2><article><p>A short introduction to grid systems.</p><blockquote><b>Keep the rhythm</b></blockquote><p>Chapter two</p></article></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            144.90625,
+            151.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "ARTICLE",
+        {
+          "h": [
+            97,
+            104
+          ]
+        }
+      ],
+      [
+        4,
+        "BLOCKQUOTE",
+        {
+          "h": [
+            29,
+            36
+          ]
+        }
+      ],
+      [
+        5,
+        "B",
+        {
+          "h": [
+            29,
+            36
+          ]
+        }
+      ],
+      [
+        6,
+        "P",
+        {
+          "y": [
+            79,
+            86
+          ]
+        }
+      ]
+    ],
+    "before": "c4792a68babeb113d6ac62f1e98ea59c79ab574089ec96161bc4ea16b56e4133",
+    "after": "4a2c9c817ca091d02127449486fe2ae9958760881e1635d381f166779ade0515"
+  },
+  {
+    "id": "article-color",
+    "kind": "color",
+    "slug": "article",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{max-width:540px;margin:auto}blockquote{border-left:5px solid orange;padding-left:14px}b{display:block;background:#cfe8f2;padding:6px;width:250px;margin-left:20px;font-size:15px;color:#993322;border-radius:4px}</style><body><h2>Design notes</h2><article><p>A short introduction to grid systems.</p><blockquote><b>Keep the rhythm</b></blockquote><p>Chapter two</p></article></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "fg": [
+            "rgb(17, 68, 51)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "c4792a68babeb113d6ac62f1e98ea59c79ab574089ec96161bc4ea16b56e4133",
+    "after": "c988f828c4269bc77c21e7ab78fd27c60c11c1a64a9138119886b0eaa19791ab"
+  },
+  {
+    "id": "article-paint",
+    "kind": "paint",
+    "slug": "article",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}article{max-width:540px;margin:auto}blockquote{border-left:5px solid orange;padding-left:14px}b{display:block;background:#cfe8f2;padding:6px;width:250px;margin-left:20px;font-size:15px;color:#114433;border-radius:22px}</style><body><h2>Design notes</h2><article><p>A short introduction to grid systems.</p><blockquote><b>Keep the rhythm</b></blockquote><p>Chapter two</p></article></body>",
+    "facts": [],
+    "before": "c4792a68babeb113d6ac62f1e98ea59c79ab574089ec96161bc4ea16b56e4133",
+    "after": "a66b188acdff31835d6beb19230d6efb4f1a6fcba36f208f69db07fb5d347618"
+  },
+  {
+    "id": "search-size",
+    "kind": "size",
+    "slug": "search",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}li{list-style:none;display:flex;flex-direction:column;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:97px;padding-left:21px;line-height:27px;background:#ffeebb;border-radius:5px}</style><body><header>Results</header><ul><li><h3>Documentation</h3><b>Install guide</b><small>Updated Friday</small></li></ul></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            188.4375,
+            205.4375
+          ]
+        }
+      ],
+      [
+        2,
+        "UL",
+        {
+          "h": [
+            154.4375,
+            171.4375
+          ]
+        }
+      ],
+      [
+        3,
+        "LI",
+        {
+          "h": [
+            154.4375,
+            171.4375
+          ]
+        }
+      ],
+      [
+        5,
+        "B",
+        {
+          "h": [
+            80,
+            97
+          ]
+        }
+      ],
+      [
+        6,
+        "SMALL",
+        {
+          "y": [
+            139.4375,
+            156.4375
+          ]
+        }
+      ]
+    ],
+    "before": "4f14cbfa80ae81e16bf341c3ce59fbbee758cc43c9e94a36bfc87f3f80edcef9",
+    "after": "c161da192ceb4823f2da1d2944e825ad57fcad49914ae12ece3b8ed5a568d783"
+  },
+  {
+    "id": "search-spacing",
+    "kind": "spacing",
+    "slug": "search",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}li{list-style:none;display:flex;flex-direction:column;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:80px;padding-left:40px;line-height:27px;background:#ffeebb;border-radius:5px}</style><body><header>Results</header><ul><li><h3>Documentation</h3><b>Install guide</b><small>Updated Friday</small></li></ul></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "x": [
+            293.828125,
+            284.328125
+          ],
+          "w": [
+            120.34375,
+            139.34375
+          ]
+        }
+      ]
+    ],
+    "before": "4f14cbfa80ae81e16bf341c3ce59fbbee758cc43c9e94a36bfc87f3f80edcef9",
+    "after": "dbcff0d3b4899b0c272d5d253c52f755734f3ca5a444555a3e938afc426ef69f"
+  },
+  {
+    "id": "search-type",
+    "kind": "type",
+    "slug": "search",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}li{list-style:none;display:flex;flex-direction:column;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:80px;padding-left:21px;line-height:35px;background:#ffeebb;border-radius:5px}</style><body><header>Results</header><ul><li><h3>Documentation</h3><b>Install guide</b><small>Updated Friday</small></li></ul></body>",
+    "facts": [],
+    "before": "4f14cbfa80ae81e16bf341c3ce59fbbee758cc43c9e94a36bfc87f3f80edcef9",
+    "after": "111b0bdf367578c027da4707b7d4552aa5deb4c46e037e5191c51c02032d0668"
+  },
+  {
+    "id": "search-color",
+    "kind": "color",
+    "slug": "search",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}li{list-style:none;display:flex;flex-direction:column;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:80px;padding-left:21px;line-height:27px;background:#eebbaa;border-radius:5px}</style><body><header>Results</header><ul><li><h3>Documentation</h3><b>Install guide</b><small>Updated Friday</small></li></ul></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "bg": [
+            "rgb(255, 238, 187)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "4f14cbfa80ae81e16bf341c3ce59fbbee758cc43c9e94a36bfc87f3f80edcef9",
+    "after": "27aaa6637c8091333427b1b65a243a835f2ddc306af0bc670c5816fe21c40962"
+  },
+  {
+    "id": "search-paint",
+    "kind": "paint",
+    "slug": "search",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}li{list-style:none;display:flex;flex-direction:column;align-items:center}b{display:block;background:#cfe8f2;padding:6px;height:80px;padding-left:21px;line-height:27px;background:#ffeebb;border-radius:23px}</style><body><header>Results</header><ul><li><h3>Documentation</h3><b>Install guide</b><small>Updated Friday</small></li></ul></body>",
+    "facts": [],
+    "before": "4f14cbfa80ae81e16bf341c3ce59fbbee758cc43c9e94a36bfc87f3f80edcef9",
+    "after": "3543cbe4a8019ae0543f60df5f98eb78b1378fa7147d7dfe4ce9fa9c2e241874"
+  },
+  {
+    "id": "mail-size",
+    "kind": "size",
+    "slug": "mail",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex}nav{flex:0 0 120px;background:#bdd;padding:20px}article{flex:1;padding-left:24px}b{display:block;background:#cfe8f2;padding:6px;width:306px;margin-top:22px;font-size:17px;color:#441122;border-radius:6px}</style><body><main><nav>Inbox<br>Starred<br>Sent</nav><article><h2>New messages</h2><b>Team meeting</b><p>Tomorrow at noon</p></article></main></body>",
+    "facts": [
+      [
+        7,
+        "B",
+        {
+          "w": [
+            256,
+            306
+          ]
+        }
+      ]
+    ],
+    "before": "506a00672f4247ead7cb3cad9dc109fe9888230c6b13c2b32364a9af6bacaef6",
+    "after": "68103fc38c2dc5b42b797e0fb09e77b33cb79c5c1300a8be4ca2e62e74adf438"
+  },
+  {
+    "id": "mail-spacing",
+    "kind": "spacing",
+    "slug": "mail",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex}nav{flex:0 0 120px;background:#bdd;padding:20px}article{flex:1;padding-left:24px}b{display:block;background:#cfe8f2;padding:6px;width:256px;margin-top:34px;font-size:17px;color:#441122;border-radius:6px}</style><body><main><nav>Inbox<br>Starred<br>Sent</nav><article><h2>New messages</h2><b>Team meeting</b><p>Tomorrow at noon</p></article></main></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            151.90625,
+            163.90625
+          ]
+        }
+      ],
+      [
+        1,
+        "MAIN",
+        {
+          "h": [
+            151.90625,
+            163.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "NAV",
+        {
+          "h": [
+            151.90625,
+            163.90625
+          ]
+        }
+      ],
+      [
+        5,
+        "ARTICLE",
+        {
+          "h": [
+            151.90625,
+            163.90625
+          ]
+        }
+      ],
+      [
+        7,
+        "B",
+        {
+          "y": [
+            69.90625,
+            81.90625
+          ]
+        }
+      ],
+      [
+        8,
+        "P",
+        {
+          "y": [
+            117.90625,
+            129.90625
+          ]
+        }
+      ]
+    ],
+    "before": "506a00672f4247ead7cb3cad9dc109fe9888230c6b13c2b32364a9af6bacaef6",
+    "after": "e94f748629718412ac8b98558c29bac907554d8836732b0fd5413dc97831f8a4"
+  },
+  {
+    "id": "mail-type",
+    "kind": "type",
+    "slug": "mail",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex}nav{flex:0 0 120px;background:#bdd;padding:20px}article{flex:1;padding-left:24px}b{display:block;background:#cfe8f2;padding:6px;width:256px;margin-top:22px;font-size:23px;color:#441122;border-radius:6px}</style><body><main><nav>Inbox<br>Starred<br>Sent</nav><article><h2>New messages</h2><b>Team meeting</b><p>Tomorrow at noon</p></article></main></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            151.90625,
+            158.90625
+          ]
+        }
+      ],
+      [
+        1,
+        "MAIN",
+        {
+          "h": [
+            151.90625,
+            158.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "NAV",
+        {
+          "h": [
+            151.90625,
+            158.90625
+          ]
+        }
+      ],
+      [
+        5,
+        "ARTICLE",
+        {
+          "h": [
+            151.90625,
+            158.90625
+          ]
+        }
+      ],
+      [
+        7,
+        "B",
+        {
+          "h": [
+            32,
+            39
+          ]
+        }
+      ],
+      [
+        8,
+        "P",
+        {
+          "y": [
+            117.90625,
+            124.90625
+          ]
+        }
+      ]
+    ],
+    "before": "506a00672f4247ead7cb3cad9dc109fe9888230c6b13c2b32364a9af6bacaef6",
+    "after": "ac7caf63ef6900fdb68a9f85301b075729e8e9bef6cdbb3ece26d953c4865f94"
+  },
+  {
+    "id": "mail-color",
+    "kind": "color",
+    "slug": "mail",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex}nav{flex:0 0 120px;background:#bdd;padding:20px}article{flex:1;padding-left:24px}b{display:block;background:#cfe8f2;padding:6px;width:256px;margin-top:22px;font-size:17px;color:#993322;border-radius:6px}</style><body><main><nav>Inbox<br>Starred<br>Sent</nav><article><h2>New messages</h2><b>Team meeting</b><p>Tomorrow at noon</p></article></main></body>",
+    "facts": [
+      [
+        7,
+        "B",
+        {
+          "fg": [
+            "rgb(68, 17, 34)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "506a00672f4247ead7cb3cad9dc109fe9888230c6b13c2b32364a9af6bacaef6",
+    "after": "6a8be94d000ca9b2c56510058b9afccba2065e7f0fb9991fe103f58df12896de"
+  },
+  {
+    "id": "mail-paint",
+    "kind": "paint",
+    "slug": "mail",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex}nav{flex:0 0 120px;background:#bdd;padding:20px}article{flex:1;padding-left:24px}b{display:block;background:#cfe8f2;padding:6px;width:256px;margin-top:22px;font-size:17px;color:#441122;border-radius:24px}</style><body><main><nav>Inbox<br>Starred<br>Sent</nav><article><h2>New messages</h2><b>Team meeting</b><p>Tomorrow at noon</p></article></main></body>",
+    "facts": [],
+    "before": "506a00672f4247ead7cb3cad9dc109fe9888230c6b13c2b32364a9af6bacaef6",
+    "after": "72ae591e37e089cf6496bead161122710fad7eaf001320322900479b3bdd4b91"
+  },
+  {
+    "id": "invoice-size",
+    "kind": "size",
+    "slug": "invoice",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}table{width:100%;border-collapse:collapse}th,td{border:1px solid #abc;padding:10px}b{display:block;background:#cfe8f2;padding:6px;height:99px;padding-top:23px;line-height:24px;background:#cceedd;border-radius:7px}</style><body><h2>Invoice</h2><table><tr><th>Seats</th><td>42</td></tr><tr><th>Subtotal</th><td><b>840 USD</b></td></tr></table></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            192.90625,
+            207.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "TABLE",
+        {
+          "h": [
+            145,
+            160
+          ]
+        }
+      ],
+      [
+        3,
+        "TBODY",
+        {
+          "h": [
+            144,
+            159
+          ]
+        }
+      ],
+      [
+        7,
+        "TR",
+        {
+          "h": [
+            105,
+            120
+          ]
+        }
+      ],
+      [
+        8,
+        "TH",
+        {
+          "h": [
+            105,
+            120
+          ]
+        }
+      ],
+      [
+        9,
+        "TD",
+        {
+          "h": [
+            105,
+            120
+          ]
+        }
+      ],
+      [
+        10,
+        "B",
+        {
+          "h": [
+            84,
+            99
+          ]
+        }
+      ]
+    ],
+    "before": "4ffa7575966d7d00e2adb7e9944dba0f0cf97b243174f47c0fe101363251f22a",
+    "after": "498a020388e636c2e84769636f403a84e118b3c47d187f9500bff467eb6a392f"
+  },
+  {
+    "id": "invoice-spacing",
+    "kind": "spacing",
+    "slug": "invoice",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}table{width:100%;border-collapse:collapse}th,td{border:1px solid #abc;padding:10px}b{display:block;background:#cfe8f2;padding:6px;height:84px;padding-top:35px;line-height:24px;background:#cceedd;border-radius:7px}</style><body><h2>Invoice</h2><table><tr><th>Seats</th><td>42</td></tr><tr><th>Subtotal</th><td><b>840 USD</b></td></tr></table></body>",
+    "facts": [],
+    "before": "4ffa7575966d7d00e2adb7e9944dba0f0cf97b243174f47c0fe101363251f22a",
+    "after": "3421f47ae11c5b275a399c2ebd01ce9e595d338f402886b920f00918b4133e9e"
+  },
+  {
+    "id": "invoice-type",
+    "kind": "type",
+    "slug": "invoice",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}table{width:100%;border-collapse:collapse}th,td{border:1px solid #abc;padding:10px}b{display:block;background:#cfe8f2;padding:6px;height:84px;padding-top:23px;line-height:37px;background:#cceedd;border-radius:7px}</style><body><h2>Invoice</h2><table><tr><th>Seats</th><td>42</td></tr><tr><th>Subtotal</th><td><b>840 USD</b></td></tr></table></body>",
+    "facts": [],
+    "before": "4ffa7575966d7d00e2adb7e9944dba0f0cf97b243174f47c0fe101363251f22a",
+    "after": "8a64748ca37186f29f3e27e27cc799bc8fff9a477deb45760c1c7d50c9dd8648"
+  },
+  {
+    "id": "invoice-color",
+    "kind": "color",
+    "slug": "invoice",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}table{width:100%;border-collapse:collapse}th,td{border:1px solid #abc;padding:10px}b{display:block;background:#cfe8f2;padding:6px;height:84px;padding-top:23px;line-height:24px;background:#eebbaa;border-radius:7px}</style><body><h2>Invoice</h2><table><tr><th>Seats</th><td>42</td></tr><tr><th>Subtotal</th><td><b>840 USD</b></td></tr></table></body>",
+    "facts": [
+      [
+        10,
+        "B",
+        {
+          "bg": [
+            "rgb(204, 238, 221)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "4ffa7575966d7d00e2adb7e9944dba0f0cf97b243174f47c0fe101363251f22a",
+    "after": "56e2b512ed3c1be913b4924d563c30f19c0531ae220ae8b06ee5c38edbe35be1"
+  },
+  {
+    "id": "invoice-paint",
+    "kind": "paint",
+    "slug": "invoice",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}table{width:100%;border-collapse:collapse}th,td{border:1px solid #abc;padding:10px}b{display:block;background:#cfe8f2;padding:6px;height:84px;padding-top:23px;line-height:24px;background:#cceedd;border-radius:25px}</style><body><h2>Invoice</h2><table><tr><th>Seats</th><td>42</td></tr><tr><th>Subtotal</th><td><b>840 USD</b></td></tr></table></body>",
+    "facts": [],
+    "before": "4ffa7575966d7d00e2adb7e9944dba0f0cf97b243174f47c0fe101363251f22a",
+    "after": "2e7d2173f942962b53a63a97a0f6889ead25d6db173c627ce0998b472327abd4"
+  },
+  {
+    "id": "player-size",
+    "kind": "size",
+    "slug": "player",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;flex-direction:column;justify-content:space-between;height:340px;background:#cce;padding:16px}footer{display:flex;justify-content:space-between;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:308px;margin-left:24px;font-size:19px;color:#331155;border-radius:8px}</style><body><main><h2>Lesson 7</h2><footer><b>Resume</b><time>12:30</time></footer></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "w": [
+            262,
+            308
+          ]
+        }
+      ]
+    ],
+    "before": "1de3193c8539eda313bf5586df3a25bf97552963b317180d4da435e3d6b1c2fd",
+    "after": "92ed43e622cbf06c7abcd3d494b467e48b9535cd26792da074f00ab370419b84"
+  },
+  {
+    "id": "player-spacing",
+    "kind": "spacing",
+    "slug": "player",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;flex-direction:column;justify-content:space-between;height:340px;background:#cce;padding:16px}footer{display:flex;justify-content:space-between;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:262px;margin-left:36px;font-size:19px;color:#331155;border-radius:8px}</style><body><main><h2>Lesson 7</h2><footer><b>Resume</b><time>12:30</time></footer></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "x": [
+            24,
+            36
+          ]
+        }
+      ]
+    ],
+    "before": "1de3193c8539eda313bf5586df3a25bf97552963b317180d4da435e3d6b1c2fd",
+    "after": "abb8c26276c9708e2908eb338e3c28cb73238e31e0ff30aebc0e1a5e7b3f0fe8"
+  },
+  {
+    "id": "player-type",
+    "kind": "type",
+    "slug": "player",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;flex-direction:column;justify-content:space-between;height:340px;background:#cce;padding:16px}footer{display:flex;justify-content:space-between;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:262px;margin-left:24px;font-size:22px;color:#331155;border-radius:8px}</style><body><main><h2>Lesson 7</h2><footer><b>Resume</b><time>12:30</time></footer></main></body>",
+    "facts": [
+      [
+        3,
+        "FOOTER",
+        {
+          "y": [
+            290,
+            286
+          ],
+          "h": [
+            34,
+            38
+          ]
+        }
+      ],
+      [
+        4,
+        "B",
+        {
+          "h": [
+            34,
+            38
+          ]
+        }
+      ],
+      [
+        5,
+        "TIME",
+        {
+          "y": [
+            8,
+            10
+          ]
+        }
+      ]
+    ],
+    "before": "1de3193c8539eda313bf5586df3a25bf97552963b317180d4da435e3d6b1c2fd",
+    "after": "3383fc4675ee98c2a4d32692dd781601ef741b5c32303763a5b957a86afc5a79"
+  },
+  {
+    "id": "player-color",
+    "kind": "color",
+    "slug": "player",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;flex-direction:column;justify-content:space-between;height:340px;background:#cce;padding:16px}footer{display:flex;justify-content:space-between;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:262px;margin-left:24px;font-size:19px;color:#993322;border-radius:8px}</style><body><main><h2>Lesson 7</h2><footer><b>Resume</b><time>12:30</time></footer></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "fg": [
+            "rgb(51, 17, 85)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "1de3193c8539eda313bf5586df3a25bf97552963b317180d4da435e3d6b1c2fd",
+    "after": "ef4e6eec48bcda317c3e6d01c47930ab263ea748a78d6ef4031f4f9881df5849"
+  },
+  {
+    "id": "player-paint",
+    "kind": "paint",
+    "slug": "player",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}main{display:flex;flex-direction:column;justify-content:space-between;height:340px;background:#cce;padding:16px}footer{display:flex;justify-content:space-between;align-items:center}b{display:block;background:#cfe8f2;padding:6px;width:262px;margin-left:24px;font-size:19px;color:#331155;border-radius:18px}</style><body><main><h2>Lesson 7</h2><footer><b>Resume</b><time>12:30</time></footer></main></body>",
+    "facts": [],
+    "before": "1de3193c8539eda313bf5586df3a25bf97552963b317180d4da435e3d6b1c2fd",
+    "after": "b56e43634bf966f3aac28cc907a68dc32d9463679e1678a8f914a22b64f4d528"
+  },
+  {
+    "id": "gallery-size",
+    "kind": "size",
+    "slug": "gallery",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}figure{max-width:400px;margin:auto}div{height:180px;background:#bcd}figcaption{display:flex;justify-content:center}b{display:block;background:#cfe8f2;padding:6px;height:101px;padding-left:25px;line-height:26px;background:#ccddee;border-radius:9px}</style><body><h2>Collection</h2><figure><div></div><figcaption><b>Winter series</b></figcaption></figure></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            315.90625,
+            328.90625
+          ]
+        }
+      ],
+      [
+        2,
+        "FIGURE",
+        {
+          "h": [
+            268,
+            281
+          ]
+        }
+      ],
+      [
+        4,
+        "FIGCAPTION",
+        {
+          "h": [
+            88,
+            101
+          ]
+        }
+      ],
+      [
+        5,
+        "B",
+        {
+          "h": [
+            88,
+            101
+          ]
+        }
+      ]
+    ],
+    "before": "362e075d4939859233e051d6a28f4dd5b8729d16b0f1cd1db5a8bc3c0abeab59",
+    "after": "193eec0844dd56bf398006a4037188b8119632b4b96c90630dbe461caa1c18fa"
+  },
+  {
+    "id": "gallery-spacing",
+    "kind": "spacing",
+    "slug": "gallery",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}figure{max-width:400px;margin:auto}div{height:180px;background:#bcd}figcaption{display:flex;justify-content:center}b{display:block;background:#cfe8f2;padding:6px;height:88px;padding-left:37px;line-height:26px;background:#ccddee;border-radius:9px}</style><body><h2>Collection</h2><figure><div></div><figcaption><b>Winter series</b></figcaption></figure></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "x": [
+            134.328125,
+            128.328125
+          ],
+          "w": [
+            131.34375,
+            143.34375
+          ]
+        }
+      ]
+    ],
+    "before": "362e075d4939859233e051d6a28f4dd5b8729d16b0f1cd1db5a8bc3c0abeab59",
+    "after": "47d2fa87a238aa77c029d915945ab02677df6e219f12717b3d3d8c898132696d"
+  },
+  {
+    "id": "gallery-type",
+    "kind": "type",
+    "slug": "gallery",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}figure{max-width:400px;margin:auto}div{height:180px;background:#bcd}figcaption{display:flex;justify-content:center}b{display:block;background:#cfe8f2;padding:6px;height:88px;padding-left:25px;line-height:35px;background:#ccddee;border-radius:9px}</style><body><h2>Collection</h2><figure><div></div><figcaption><b>Winter series</b></figcaption></figure></body>",
+    "facts": [],
+    "before": "362e075d4939859233e051d6a28f4dd5b8729d16b0f1cd1db5a8bc3c0abeab59",
+    "after": "dd37bcbc7a16f6bf174edacf839eb252a98dcd0f139bf6bf4cccaba2be0c2b52"
+  },
+  {
+    "id": "gallery-color",
+    "kind": "color",
+    "slug": "gallery",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}figure{max-width:400px;margin:auto}div{height:180px;background:#bcd}figcaption{display:flex;justify-content:center}b{display:block;background:#cfe8f2;padding:6px;height:88px;padding-left:25px;line-height:26px;background:#eebbaa;border-radius:9px}</style><body><h2>Collection</h2><figure><div></div><figcaption><b>Winter series</b></figcaption></figure></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "bg": [
+            "rgb(204, 221, 238)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "362e075d4939859233e051d6a28f4dd5b8729d16b0f1cd1db5a8bc3c0abeab59",
+    "after": "26da4e0fb08ba966940c5c62ac35100058a6a46dc6bd29211fddccfbcedb982e"
+  },
+  {
+    "id": "gallery-paint",
+    "kind": "paint",
+    "slug": "gallery",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}figure{max-width:400px;margin:auto}div{height:180px;background:#bcd}figcaption{display:flex;justify-content:center}b{display:block;background:#cfe8f2;padding:6px;height:88px;padding-left:25px;line-height:26px;background:#ccddee;border-radius:19px}</style><body><h2>Collection</h2><figure><div></div><figcaption><b>Winter series</b></figcaption></figure></body>",
+    "facts": [],
+    "before": "362e075d4939859233e051d6a28f4dd5b8729d16b0f1cd1db5a8bc3c0abeab59",
+    "after": "dc010bbf6d0a8f5bec0c8105cc0640b78ee57b1d43a8bf736ea41b11b821474a"
+  },
+  {
+    "id": "report-size",
+    "kind": "size",
+    "slug": "report",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}section{display:grid;justify-items:start;border:1px solid #789;padding:14px}footer{margin-top:20px}b{display:block;background:#cfe8f2;padding:6px;width:310px;margin-top:26px;font-size:15px;color:#114433;border-radius:4px}</style><body><main><h2>Overview</h2><section><small>Active users</small><b>12,420</b><span>Weekly</span></section><footer>Last 30 days</footer></main></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "w": [
+            268,
+            310
+          ]
+        }
+      ]
+    ],
+    "before": "0f1827173b0b6832001a68a9ebe3e8a8610b009b904459fc6ba1b0a149b77bc3",
+    "after": "f6911e32ba2bab97e088874ff0d3324416f60ce59dc28f64f83d0cc2362258dc"
+  },
+  {
+    "id": "report-spacing",
+    "kind": "spacing",
+    "slug": "report",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}section{display:grid;justify-items:start;border:1px solid #789;padding:14px}footer{margin-top:20px}b{display:block;background:#cfe8f2;padding:6px;width:268px;margin-top:38px;font-size:15px;color:#114433;border-radius:4px}</style><body><main><h2>Overview</h2><section><small>Active users</small><b>12,420</b><span>Weekly</span></section><footer>Last 30 days</footer></main></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            203.90625,
+            215.90625
+          ]
+        }
+      ],
+      [
+        1,
+        "MAIN",
+        {
+          "h": [
+            203.90625,
+            215.90625
+          ]
+        }
+      ],
+      [
+        3,
+        "SECTION",
+        {
+          "h": [
+            118,
+            130
+          ]
+        }
+      ],
+      [
+        5,
+        "B",
+        {
+          "y": [
+            56,
+            68
+          ]
+        }
+      ],
+      [
+        6,
+        "SPAN",
+        {
+          "y": [
+            85,
+            97
+          ]
+        }
+      ],
+      [
+        7,
+        "FOOTER",
+        {
+          "y": [
+            185.90625,
+            197.90625
+          ]
+        }
+      ]
+    ],
+    "before": "0f1827173b0b6832001a68a9ebe3e8a8610b009b904459fc6ba1b0a149b77bc3",
+    "after": "8dbc572f33f40c9689e2703d09b038a5fa61294b3ff291a414a1c7c1caa8bde6"
+  },
+  {
+    "id": "report-type",
+    "kind": "type",
+    "slug": "report",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}section{display:grid;justify-items:start;border:1px solid #789;padding:14px}footer{margin-top:20px}b{display:block;background:#cfe8f2;padding:6px;width:268px;margin-top:26px;font-size:21px;color:#114433;border-radius:4px}</style><body><main><h2>Overview</h2><section><small>Active users</small><b>12,420</b><span>Weekly</span></section><footer>Last 30 days</footer></main></body>",
+    "facts": [
+      [
+        0,
+        "BODY",
+        {
+          "h": [
+            203.90625,
+            210.90625
+          ]
+        }
+      ],
+      [
+        1,
+        "MAIN",
+        {
+          "h": [
+            203.90625,
+            210.90625
+          ]
+        }
+      ],
+      [
+        3,
+        "SECTION",
+        {
+          "h": [
+            118,
+            125
+          ]
+        }
+      ],
+      [
+        5,
+        "B",
+        {
+          "h": [
+            29,
+            36
+          ]
+        }
+      ],
+      [
+        6,
+        "SPAN",
+        {
+          "y": [
+            85,
+            92
+          ]
+        }
+      ],
+      [
+        7,
+        "FOOTER",
+        {
+          "y": [
+            185.90625,
+            192.90625
+          ]
+        }
+      ]
+    ],
+    "before": "0f1827173b0b6832001a68a9ebe3e8a8610b009b904459fc6ba1b0a149b77bc3",
+    "after": "c6f9d0331cd5807f9f0ef6cfb7367326ec417fd9d5ee635dc2b41caca92e0368"
+  },
+  {
+    "id": "report-color",
+    "kind": "color",
+    "slug": "report",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}section{display:grid;justify-items:start;border:1px solid #789;padding:14px}footer{margin-top:20px}b{display:block;background:#cfe8f2;padding:6px;width:268px;margin-top:26px;font-size:15px;color:#993322;border-radius:4px}</style><body><main><h2>Overview</h2><section><small>Active users</small><b>12,420</b><span>Weekly</span></section><footer>Last 30 days</footer></main></body>",
+    "facts": [
+      [
+        5,
+        "B",
+        {
+          "fg": [
+            "rgb(17, 68, 51)",
+            "rgb(153, 51, 34)"
+          ]
+        }
+      ]
+    ],
+    "before": "0f1827173b0b6832001a68a9ebe3e8a8610b009b904459fc6ba1b0a149b77bc3",
+    "after": "ee85790a46f0d3cbcdbfced833fd41bbf36539ba29d470099d350c376edd57a1"
+  },
+  {
+    "id": "report-paint",
+    "kind": "paint",
+    "slug": "report",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}section{display:grid;justify-items:start;border:1px solid #789;padding:14px}footer{margin-top:20px}b{display:block;background:#cfe8f2;padding:6px;width:268px;margin-top:26px;font-size:15px;color:#114433;border-radius:20px}</style><body><main><h2>Overview</h2><section><small>Active users</small><b>12,420</b><span>Weekly</span></section><footer>Last 30 days</footer></main></body>",
+    "facts": [],
+    "before": "0f1827173b0b6832001a68a9ebe3e8a8610b009b904459fc6ba1b0a149b77bc3",
+    "after": "8c3cf9773d38f7baf8110be463977e08e44a4fdae19a078d134e54d1229002a2"
+  },
+  {
+    "id": "status-size",
+    "kind": "size",
+    "slug": "status",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}aside{float:right;background:#def;padding:10px}article{padding:12px}b{display:block;background:#cfe8f2;padding:6px;height:103px;padding-top:27px;line-height:28px;background:#ffeebb;border-radius:5px}</style><body><h2>Service health</h2><main><aside><b>Operational</b><small>Updated now</small></aside><article>All regions available.</article></main></body>",
+    "facts": [
+      [
+        3,
+        "ASIDE",
+        {
+          "h": [
+            130,
+            141
+          ]
+        }
+      ],
+      [
+        4,
+        "B",
+        {
+          "h": [
+            92,
+            103
+          ]
+        }
+      ],
+      [
+        5,
+        "SMALL",
+        {
+          "y": [
+            104,
+            115
+          ]
+        }
+      ]
+    ],
+    "before": "e4841842f1b5274f9e65d7e2e148be8c78576c64e2aa5aa6a117ac8edb7719df",
+    "after": "a3b6ad93e0c7e53919706cc4e27b02c47fab4e4dbe3e688a76270cb35232f123"
+  },
+  {
+    "id": "status-spacing",
+    "kind": "spacing",
+    "slug": "status",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}aside{float:right;background:#def;padding:10px}article{padding:12px}b{display:block;background:#cfe8f2;padding:6px;height:92px;padding-top:39px;line-height:28px;background:#ffeebb;border-radius:5px}</style><body><h2>Service health</h2><main><aside><b>Operational</b><small>Updated now</small></aside><article>All regions available.</article></main></body>",
+    "facts": [],
+    "before": "e4841842f1b5274f9e65d7e2e148be8c78576c64e2aa5aa6a117ac8edb7719df",
+    "after": "fcdab462a810eefd01840b3f9ee51cfa233445516fdfab99cdaef7dcc99fb220"
+  },
+  {
+    "id": "status-type",
+    "kind": "type",
+    "slug": "status",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}aside{float:right;background:#def;padding:10px}article{padding:12px}b{display:block;background:#cfe8f2;padding:6px;height:92px;padding-top:27px;line-height:37px;background:#ffeebb;border-radius:5px}</style><body><h2>Service health</h2><main><aside><b>Operational</b><small>Updated now</small></aside><article>All regions available.</article></main></body>",
+    "facts": [],
+    "before": "e4841842f1b5274f9e65d7e2e148be8c78576c64e2aa5aa6a117ac8edb7719df",
+    "after": "6ea5388d29cbde2678c694f5d89b668145eb89abf9b0df19f96a155e11b67c25"
+  },
+  {
+    "id": "status-color",
+    "kind": "color",
+    "slug": "status",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}aside{float:right;background:#def;padding:10px}article{padding:12px}b{display:block;background:#cfe8f2;padding:6px;height:92px;padding-top:27px;line-height:28px;background:#eebbaa;border-radius:5px}</style><body><h2>Service health</h2><main><aside><b>Operational</b><small>Updated now</small></aside><article>All regions available.</article></main></body>",
+    "facts": [
+      [
+        4,
+        "B",
+        {
+          "bg": [
+            "rgb(255, 238, 187)",
+            "rgb(238, 187, 170)"
+          ]
+        }
+      ]
+    ],
+    "before": "e4841842f1b5274f9e65d7e2e148be8c78576c64e2aa5aa6a117ac8edb7719df",
+    "after": "304890a8503294fc1451e84b4442ba6d15c9d3e4d2ffa818e9f372d892689afd"
+  },
+  {
+    "id": "status-paint",
+    "kind": "paint",
+    "slug": "status",
+    "broken": "<!doctype html><style>*{box-sizing:border-box}body{margin:26px;background:#f5f7fa;font:16px Arial;color:#183042}aside{float:right;background:#def;padding:10px}article{padding:12px}b{display:block;background:#cfe8f2;padding:6px;height:92px;padding-top:27px;line-height:28px;background:#ffeebb;border-radius:21px}</style><body><h2>Service health</h2><main><aside><b>Operational</b><small>Updated now</small></aside><article>All regions available.</article></main></body>",
+    "facts": [],
+    "before": "e4841842f1b5274f9e65d7e2e148be8c78576c64e2aa5aa6a117ac8edb7719df",
+    "after": "502730cef450c43420594ba48bd9eeefc5b4e71331c83633a488587a8a3c43f8"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "slug": "stock",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "stock",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "thread",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "thread",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "checkout",
+    "width": 800,
+    "clean": false,
+    "equivalent": false,
+    "negative": true
+  },
+  {
+    "slug": "checkout",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "compare",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "compare",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "terminal",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "terminal",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "map",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "map",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "event",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "event",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "account",
+    "width": 800,
+    "clean": false,
+    "equivalent": false,
+    "negative": true
+  },
+  {
+    "slug": "account",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "board",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "board",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "audio",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "audio",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "settings",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "settings",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "modal",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "modal",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "article",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "article",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "search",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "search",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "mail",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "mail",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "invoice",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "invoice",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "player",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "player",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "gallery",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "gallery",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "report",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "report",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "status",
+    "width": 800,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  },
+  {
+    "slug": "status",
+    "width": 620,
+    "clean": true,
+    "equivalent": true,
+    "negative": true
+  }
+]
